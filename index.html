@@ -308,12 +308,12 @@
         <section id="example-1context">
           <h2>Context with a string</h2>
 
-          <figure>
-            <figcaption>
+          <aside class="example">
+            <p>
               Document providing a context as a string.
-            </figcaption>
+            </p>
             <div id="ex1-context" style="display: block;">
-              <pre class="example highlight json">
+              <pre class="example json">
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "A note",
@@ -322,18 +322,18 @@
 }
               </pre>
             </div>
-          </figure>
+          </aside>
         </section>
 
         <section id="example-2context">
           <h2>Context with an object</h2>
 
-          <figure>
-            <figcaption>
+          <aside class="example">
+            <p>
               Document providing context as an object using the <code>@vocab</code> keyword and a prefix for extension terms.
-            </figcaption>
+            </p>
             <div id="ex2-context" style="display: block;">
-              <pre class="example highlight json">
+              <pre class="example json">
 {
   "@context": {
      "@vocab": "https://www.w3.org/ns/activitystreams#",
@@ -348,18 +348,18 @@
 }
               </pre>
             </div>
-          </figure>
+          </aside>
         </section>
 
         <section id="example-3context">
           <h2>Context with an array</h2>
 
-          <figure>
-            <figcaption>
+          <aside class="example">
+            <p>
               Document providing context as an array, and including an alias for an additional term.
-            </figcaption>
+            </p>
             <div id="ex3-context" style="display: block;">
-            <pre class="example highlight json">
+            <pre class="example json">
 {
   "@context": [
      "https://www.w3.org/ns/activitystreams",
@@ -374,7 +374,7 @@
 }
               </pre>
             </div>
-          </figure>
+          </aside>
         </section>
 
         <p>
@@ -458,13 +458,13 @@ as2-date-time    = full-date "T" as2-full-time
     <section id="example-1">
       <h2>Minimal Activity</h2>
 
-  <figure>
-  <figcaption>
+  <aside class="example">
+  <p>
     Expresses the statement <code>'https://www.test.example/martin' created
     'https://example.org/foo.jpg'</code>.  No additional detail is given.
-  </figcaption>
+  </p>
 <div id="ex1-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin created an image",
   "type": "Create",
@@ -472,23 +472,23 @@ as2-date-time    = full-date "T" as2-full-time
   "object": "https://example.org/foo.jpg"
 }</pre>
   </div>
-</figure>
+</aside>
     </section>
 
     <section id="example-2">
       <h2>Basic activity with some additional detail</h2>
 
-      <figure>
-      <figcaption>
+      <aside class="example">
+      <p>
         Expresses the statement "Martin Smith added an article to the blog
         'Martin's Blog' at 3:04 PM UTC on February 10, 2015."  Some additional
         details about the article, actor and target blog are given using
         properties defined by the
         <a href="#vocabulary">Activity Streams 2.0
         Vocabulary</a>.
-      </figcaption>
+      </p>
 <div id="ex2-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin added an article to his blog",
   "type": "Add",
@@ -517,7 +517,7 @@ as2-date-time    = full-date "T" as2-full-time
   }
 }</pre>
   </div>
-    </figure>
+    </aside>
 
     </section>
 
@@ -525,13 +525,13 @@ as2-date-time    = full-date "T" as2-full-time
 
       <h2>An extended activity</h2>
 
-      <figure>
-      <figcaption>
+      <aside class="example">
+      <p>
         A more extensive, single-entry "Activity Stream" follows.
-      </figcaption>
+      </p>
 
 <div id="ex3-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin's recent activities",
   "type": "Collection",
@@ -597,7 +597,7 @@ as2-date-time    = full-date "T" as2-full-time
   ]
 }</pre>
   </div>
-</figure>
+</aside>
     </section>
   </section>
 
@@ -698,15 +698,15 @@ as2-date-time    = full-date "T" as2-full-time
         <code>type</code>).
       </p>
 
-<figure>
-  <figcaption>
+<aside class="example">
+  <p>
     Following is an example Object that uses the <code>id</code> and
     <code>type</code> properties to express the global identifier and object
     type:
-  </figcaption>
+  </p>
 
 <div id="ex4-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "id": "https://example.org/foo",
   "type": "Note",
@@ -719,7 +719,7 @@ as2-date-time    = full-date "T" as2-full-time
   "published": "2014-08-21T12:34:56Z"
 }</pre>
   </div>
-</figure>
+</aside>
 
      <p>
        The <a href="#vocabulary">Activity Vocabulary</a>
@@ -749,9 +749,9 @@ as2-date-time    = full-date "T" as2-full-time
       as illustrated in the following:
      </p>
 
-     <figure><figcaption>An Object that is both a <code>Place</code> and a <code>gr:Location</code>:</figcaption>
+     <aside class="example"><p>An Object that is both a <code>Place</code> and a <code>gr:Location</code>:</p>
 <div id="ex6-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {
@@ -765,7 +765,7 @@ as2-date-time    = full-date "T" as2-full-time
   "gr:category": "restaurants/french_restaurants"
 }</pre>
   </div>
-</figure>
+</aside>
 
      <p>
        Certain properties defined by some External Vocabularies can overlap or
@@ -796,12 +796,12 @@ as2-date-time    = full-date "T" as2-full-time
          enough to be used as a reasonable text representation of the object.
        </p>
 
-       <figure>
-         <figcaption>
+       <aside class="example">
+         <p>
            A note with a name defined by the author
-        </figcaption>
+        </p>
          <div id="ex11e-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Note",
   "id": "https://example.org/note/123",
@@ -809,14 +809,14 @@ as2-date-time    = full-date "T" as2-full-time
   "content": "I feel that the weather is appropriate to our season and location."
 }</pre>
          </div>
-         </figure>
+         </aside>
 
-         <figure>
-           <figcaption>
+         <aside class="example">
+           <p>
              A note with an automatically-generated summary
-          </figcaption>
+          </p>
            <div id="ex11f-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Note",
   "id": "https://example.org/note/124",
@@ -824,7 +824,7 @@ as2-date-time    = full-date "T" as2-full-time
   "content": "Everything is OK here."
 }</pre>
            </div>
-           </figure>
+           </aside>
 
        <p>
          The <code>name</code> and <code>summary</code> MAY be absent,
@@ -883,11 +883,11 @@ as2-date-time    = full-date "T" as2-full-time
         essentially three ways of describing such references.
       </p>
 
-      <figure><figcaption>To reference a single image without any additional
+      <aside class="example"><p>To reference a single image without any additional
       metadata, a direct association can be expressed as a JSON string
-      containing an absolute IRI.</figcaption>
+      containing an absolute IRI.</p>
 <div id="ex12-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -895,14 +895,14 @@ as2-date-time    = full-date "T" as2-full-time
   <b>"image": "https://example.org/application/123.png"</b>
 }</pre>
 </div>
-</figure>
+</aside>
 
-      <figure><figcaption>
+      <aside class="example"><p>
         Alternatively, if additional metadata is required (such as the MIME
         content type of the referenced resource) a <a>Link</a> can be used:
-      </figcaption>
+      </p>
 <div id="ex13-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -914,7 +914,7 @@ as2-date-time    = full-date "T" as2-full-time
   }</b>
 }</pre>
 </div>
-</figure>
+</aside>
 
       <p>
         Formally, the former example establishes an unqualified
@@ -924,12 +924,12 @@ as2-date-time    = full-date "T" as2-full-time
         relationship to be specified.
       </p>
 
-      <figure><figcaption>
+      <aside class="example"><p>
         If more than one value is to be expressed, A JSON Array with a
         mix of strings and <a>Link</a>s can be used:
-      </figcaption>
+      </p>
 <div id="ex14-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -944,7 +944,7 @@ as2-date-time    = full-date "T" as2-full-time
   ]</b>
 }</pre>
 </div>
-</figure>
+</aside>
 
       <p>
         Individual items contained in such an array are independent of one
@@ -974,9 +974,9 @@ as2-date-time    = full-date "T" as2-full-time
         the second is "<code>thumbnail</code>".
       </p>
 
-      <figure><figcaption></figcaption>
+      <aside class="example">
 <div id="ex15-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -992,7 +992,7 @@ as2-date-time    = full-date "T" as2-full-time
   ]
 }</pre>
 </div>
-</figure>
+</aside>
 
       <p>
         It ought to be noted that the [[!HTML5]] specification provides its
@@ -1044,9 +1044,9 @@ as2-date-time    = full-date "T" as2-full-time
         and <a href="#dfn-organization">Organization</a> instances.
       </p>
 
-      <figure><figcaption>An Activity with a Person actor extended with VCard properties:</figcaption>
+      <aside class="example"><p>An Activity with a Person actor extended with VCard properties:</p>
 <div id="ex17-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {"vcard": "http://www.w3.org/2006/vcard/ns#"}
@@ -1066,7 +1066,7 @@ as2-date-time    = full-date "T" as2-full-time
   }
 }</pre>
 </div>
-</figure>
+</aside>
 
       <p>
         While implementations are free to introduce new types of Actors beyond
@@ -1115,9 +1115,9 @@ as2-date-time    = full-date "T" as2-full-time
         of action the Activity Statement represents.
       </p>
 
-      <figure><figcaption>The following example illustrates a simple Activity:</figcaption>
+      <aside class="example"><p>The following example illustrates a simple Activity:</p>
 <div id="ex19-jsonld" style="display: block;">
-<pre class="example highlight json"><code>{
+<pre class="example json"><code>{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Joe liked a note",
   "type": "Like",
@@ -1128,7 +1128,7 @@ as2-date-time    = full-date "T" as2-full-time
 }
 </code></pre>
 </div>
-</figure>
+</aside>
 
       <p>
         The <a href="#vocabulary">Activity Vocabulary</a>
@@ -1157,11 +1157,11 @@ as2-date-time    = full-date "T" as2-full-time
         as illustrated in the following:
       </p>
 
-       <figure><figcaption>An Activity that is both a
+       <aside class="example"><p>An Activity that is both a
        <code><a href="#dfn-like">Like</a></code>
-       and a <code>http://schema.org/LikeAction</code>:</figcaption>
+       and a <code>http://schema.org/LikeAction</code>:</p>
 <div id="ex20-jsonld" style="display: block;">
-<pre class="example highlight json"><code>{
+<pre class="example json"><code>{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Joe liked a note",
   "type": ["Like", "http://schema.org/LikeAction"],
@@ -1171,7 +1171,7 @@ as2-date-time    = full-date "T" as2-full-time
   "published": "2014-09-30T12:34:56Z"
 }</code></pre>
 </div>
-</figure>
+</aside>
 
       <p>
         Implementations are free to use Activity objects in both passive and
@@ -1229,12 +1229,12 @@ as2-date-time    = full-date "T" as2-full-time
         are represented using the <code>orderedItems</code> property.
       </p>
 
-      <figure>
-        <figcaption>
+      <aside class="example">
+        <p>
           The following is a simple unordered collection:
-        </figcaption>
+        </p>
 <div id="ex21-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Object history",
   "type": "Collection",
@@ -1253,14 +1253,14 @@ as2-date-time    = full-date "T" as2-full-time
   ]
 }</pre>
 </div>
-</figure>
+</aside>
 
-      <figure>
-        <figcaption>
+      <aside class="example">
+        <p>
           The following is a simple ordered collection:
-        </figcaption>
+        </p>
 <div id="ex22-jsonld" style="display: block;">
-<pre class="example highlight json">
+<pre class="example json">
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Object history",
@@ -1281,7 +1281,7 @@ as2-date-time    = full-date "T" as2-full-time
 }
 </pre>
 </div>
-</figure>
+</aside>
 
       <section id="paging">
         <h2>Collection Paging</h2>
@@ -1379,12 +1379,12 @@ as2-date-time    = full-date "T" as2-full-time
           containing a <code><a>CollectionPage</a></code>.
         </p>
 
-      <figure>
-        <figcaption>
+      <aside class="example">
+        <p>
           The following is a simple unordered collection with paging:
-        </figcaption>
+        </p>
 <div id="ex21b-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Sally's recent activities",
   "type": "Collection",
@@ -1405,7 +1405,7 @@ as2-date-time    = full-date "T" as2-full-time
   }
 }</pre>
 </div>
-</figure>
+</aside>
 
       <p>
         Using paging with an <code>OrderedCollection</code> can be tricky
@@ -1443,21 +1443,21 @@ as2-date-time    = full-date "T" as2-full-time
         property while "<code>nameMap</code>" represents the object form.
       </p>
 
-      <figure>
-        <figcaption>A single name String value without language information:</figcaption>
+      <aside class="example">
+        <p>A single name String value without language information:</p>
 <div id="ex7-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Object",
   <b>"name": "This is the title"</b>
 }</pre>
 </div>
-</figure>
+</aside>
 
-      <figure>
-        <figcaption>Multiple, language-specific values:</figcaption>
+      <aside class="example">
+        <p>Multiple, language-specific values:</p>
 <div id="ex8-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Object",
   <b>"nameMap": {
@@ -1467,7 +1467,7 @@ as2-date-time    = full-date "T" as2-full-time
   }</b>
 }</pre>
 </div>
-</figure>
+</aside>
 
       <p>
         Every key in the object form MUST be a well-formed [[!BCP47]]
@@ -1493,10 +1493,10 @@ as2-date-time    = full-date "T" as2-full-time
         language is unknown or undetermined.
       </p>
 
-      <figure>
-        <figcaption>Using the <code>"und"</code> language tag:</figcaption>
+      <aside class="example">
+        <p>Using the <code>"und"</code> language tag:</p>
 <div id="ex11b-jsonld" style="display: block;">
-<pre class="example highlight json">
+<pre class="example json">
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Object",
@@ -1506,7 +1506,7 @@ as2-date-time    = full-date "T" as2-full-time
 }
 </pre>
 </div>
-    </figure>
+    </aside>
 
       <section id="defaultlangcontext">
         <h3>Default Language Context</h3>
@@ -1519,13 +1519,13 @@ as2-date-time    = full-date "T" as2-full-time
           to process Activity Streams 2.0 documents using JSON-LD.
         </p>
 
-        <figure>
-          <figcaption>
+        <aside class="example">
+          <p>
             Specifying the default <code>"@language"</code> within the JSON-LD
             <code>@context</code>:
-          </figcaption>
+          </p>
         <div id="ex11c-jsonld" style="display: block;">
-        <pre class="example highlight json">{
+        <pre class="example json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {
@@ -1535,7 +1535,7 @@ as2-date-time    = full-date "T" as2-full-time
   "name": "This is the title"
 }</pre>
         </div>
-      </figure>
+      </aside>
 
     </section>
 
@@ -1707,15 +1707,15 @@ as2-date-time    = full-date "T" as2-full-time
         examples below:
       </p>
 
-        <figure><figcaption>GeoJSON Point Coordinates:</figcaption>
-<pre class="example highlight json">{
+        <aside class="example"><p>GeoJSON Point Coordinates:</p>
+<pre class="example json">{
   "type": "Point",
   "coordinates": [36.74, -119.77]
-}</pre></figure>
+}</pre></aside>
 
-        <figure><figcaption>The Equivalent <code>Place</code> alternative:</figcaption>
+        <aside class="example"><p>The Equivalent <code>Place</code> alternative:</p>
 <div id="ex23-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "name": "Fresno, California",
   "type": "Place",
@@ -1723,10 +1723,10 @@ as2-date-time    = full-date "T" as2-full-time
   "longitude": -119.77
 }</pre>
 </div>
-</figure>
+</aside>
 
-<figure><figcaption>GeoJSON Polygon Coordinates:</figcaption>
-<pre class="example highlight json">{
+<aside class="example"><p>GeoJSON Polygon Coordinates:</p>
+<pre class="example json">{
   "type": "Polygon",
   "coordinates": [
     [
@@ -1737,11 +1737,11 @@ as2-date-time    = full-date "T" as2-full-time
       [100.0, 0.0]
     ]
   ]
-}</pre></figure>
+}</pre></aside>
 
-        <figure><figcaption>The Equivalent GeoSparql Well-Known-Text alternative:</figcaption>
+        <aside class="example"><p>The Equivalent GeoSparql Well-Known-Text alternative:</p>
 <div id="ex24-jsonld" style="display: block;">
-<pre class="example highlight json">{
+<pre class="example json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {"gsp": "http://www.opengis.net/ont/geosparql"}
@@ -1751,7 +1751,7 @@ as2-date-time    = full-date "T" as2-full-time
   "gsp:asWKT": "Polygon((100.0, 0.0, 101.0, 0.0, 101.0, 1.0, 100.0, 1.0, 100.0, 0.0))"
 }</pre>
 </div>
-</figure>
+</aside>
 
 <section id="compact-uris">
   <h2>Support for Compact URIs</h2>
@@ -1770,8 +1770,8 @@ as2-date-time    = full-date "T" as2-full-time
     <code>@context</code> definition. For example:
   </p>
 
-  <figure><figcaption>A JSON-LD Compact URI definition</figcaption>
-<pre class="example highlight json">{
+  <aside class="example"><p>A JSON-LD Compact URI definition</p>
+<pre class="example json">{
   "@context": {
       "ex": "https://example.org/",
       "term": {
@@ -1780,7 +1780,7 @@ as2-date-time    = full-date "T" as2-full-time
       }
   },
   "term": "ex:Foo"
-}</pre></figure>
+}</pre></aside>
 
   <p>
     In this example, both the property name <code>term</code> and the value
@@ -1832,8 +1832,8 @@ as2-date-time    = full-date "T" as2-full-time
         property is not.
       </p>
 
-      <figure><figcaption>A simple extended Object</figcaption>
-<pre class="example highlight json">{
+      <aside class="example"><p>A simple extended Object</p>
+<pre class="example json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {"foo": "https://example.org/foo"}
@@ -1842,7 +1842,7 @@ as2-date-time    = full-date "T" as2-full-time
   "content": "This is a simple note",
   "foo": 123,
   "bar": 321
-}</pre></figure>
+}</pre></aside>
 
       <p>
         An implementation that receives this Note object can choose to parse
@@ -1867,14 +1867,14 @@ as2-date-time    = full-date "T" as2-full-time
         compacted form would be:
       </p>
 
-      <figure><figcaption>The reserialized compacted form:</figcaption>
-<pre class="example highlight json">{
+      <aside class="example"><p>The reserialized compacted form:</p>
+<pre class="example json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Note",
   "content": "This is a simple note",
   "https://example.org/foo": 123,
   "bar": 321
-}</pre></figure>
+}</pre></aside>
 
       <p>
         While this is close to the original, the use of fully expanded URI
@@ -8096,9 +8096,9 @@ profile-URI   = URI</"></"></pre>
         note.
     </p>
 
-     <figure><figcaption>A series of activities; creating, editing, and deleting a note.</figcaption>
+     <aside class="example"><p>A series of activities; creating, editing, and deleting a note.</p>
 <div id="ex27-jsonld" style="display: block;">
-  <pre class="example highlight json">{
+  <pre class="example json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {
@@ -8159,7 +8159,7 @@ profile-URI   = URI</"></"></pre>
   ]
 }</pre>
   </div>
-</figure>
+</aside>
   </section>
 
   <section class="appendix informative" id="changelog">
@@ -8911,8 +8911,8 @@ profile-URI   = URI</"></"></pre>
     below:
   </p>
 
-  <figure><figcaption>A simple note with a mention an a hashtag:</figcaption>
-<pre> "Thank you @sally for all your hard work! #givingthanks" </pre></figure>
+  <aside class="example"><p>A simple note with a mention an a hashtag:</p>
+<pre class="example json"> "Thank you @sally for all your hard work! #givingthanks" </pre></aside>
 
   <p>
     A typical social software implementation would typically render such a
