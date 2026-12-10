@@ -626,7 +626,8 @@ as2-date-time    = full-date "T" as2-full-time
     </p>
 
     <section id="object">
-      <h2><dfn id="asobject">Object</dfn></h2>
+      <h2 id="object-model">Object</h2>
+      <a id="asobject" data-no-link-to-dfn></a>
 
       <p>
         The <code><a href="#dfn-object">Object</a></code>
@@ -821,7 +822,7 @@ as2-date-time    = full-date "T" as2-full-time
    </section>
 
     <section id="link">
-      <h2><dfn>Link</dfn></h2>
+      <h2 id="link-model">Link</h2>
 
       <p>
         A <code>Link</code> describes a qualified, indirect reference to another
@@ -996,7 +997,8 @@ as2-date-time    = full-date "T" as2-full-time
     </section>
 
     <section id="actors">
-      <h2><dfn id="actor">Actor</dfn></h2>
+      <h2 id="actor-model">Actor</h2>
+      <a id="actor" data-no-link-to-dfn></a>
 
       <p>
         Actor objects are specializations of the base <a>Object</a>
@@ -1069,7 +1071,8 @@ as2-date-time    = full-date "T" as2-full-time
     </section>
 
     <section id="activities">
-      <h2><dfn id="activity">Activity</dfn></h2>
+      <h2 id="activity-model">Activity</h2>
+      <a id="activity" data-no-link-to-dfn></a>
 
       <p>
         Activity objects are specializations of the base <a>Object</a>
@@ -1170,7 +1173,8 @@ as2-date-time    = full-date "T" as2-full-time
     </section>
 
     <section id="intransitiveactivities">
-      <h2><dfn id="intransitiveactivity">IntransitiveActivity</dfn></h2>
+      <h2 id="intransitiveactivity-model">IntransitiveActivity</h2>
+      <a id="intransitiveactivity" data-no-link-to-dfn></a>
 
       <p>
         IntransitiveActivity objects are specializations of the <a>Activity</a>
@@ -1180,7 +1184,8 @@ as2-date-time    = full-date "T" as2-full-time
     </section>
 
     <section id="collections">
-      <h2><dfn id="collection">Collection</dfn></h2>
+      <h2 id="collection-model">Collection</h2>
+      <a id="collection" data-no-link-to-dfn></a>
 
       <p>
         <code>Collection</code> objects are a specialization of the
@@ -1203,7 +1208,7 @@ as2-date-time    = full-date "T" as2-full-time
 
       <p>
         The items within a <code><a>Collection</a></code> can be ordered or
-        unordered. The <code><dfn>OrderedCollection</dfn></code> type MAY be
+        unordered. The <code id="orderedcollection-model">OrderedCollection</code> type MAY be
         used to identify a Collection whose items are always ordered. In the
         JSON serialization, the unordered items of a Collection are
         represented using the <code>items</code> property while ordered items
@@ -1273,7 +1278,7 @@ as2-date-time    = full-date "T" as2-full-time
           by a Collection using the <code>items</code> (or
           <code>orderedItems</code>) property alone. In such cases, the items
           within a Collection can be divided into distinct subsets or "pages".
-          A page is identified using the <code><dfn>CollectionPage</dfn></code>
+          A page is identified using the <code id="collectionpage-model">CollectionPage</code>
           type.
         </p>
 
@@ -1305,7 +1310,7 @@ as2-date-time    = full-date "T" as2-full-time
         <p>
           As with <code>Collection</code> objects, the items within a
           <code>CollectionPage</code> might be ordered or unordered.
-          The <code><dfn>OrderedCollectionPage</dfn></code> type MAY be used
+          The <code id="orderedcollectionpage-model">OrderedCollectionPage</code> type MAY be used
           to identify a page whose items are strictly ordered.
         </p>
 
@@ -2224,7 +2229,7 @@ as2-date-time    = full-date "T" as2-full-time
               </p>
               <p>
                 Refer to the
-                <a href="#collection">Activity Streams 2.0 Core</a> specification for a complete description of the
+                <a href="#collection-model">Activity Streams 2.0 Core</a> specification for a complete description of the
                 <code>Collection</code> type.
               </p>
             </td>
@@ -2329,7 +2334,7 @@ as2-date-time    = full-date "T" as2-full-time
                 <p>
                   Used to represent distinct subsets of items from a
                   <code>Collection</code>. Refer to the
-                  <a href="#dfn-collectionpage">Activity Streams 2.0 Core</a> for a complete description of the
+                  <a href="#collectionpage-model">Activity Streams 2.0 Core</a> for a complete description of the
                   <code>CollectionPage</code> object.
                 </p>
               </td>
@@ -2384,7 +2389,7 @@ as2-date-time    = full-date "T" as2-full-time
                 <p>
                   Used to represent ordered subsets of items from an
                   <code>OrderedCollection</code>. Refer to the
-                  <a href="#dfn-orderedcollectionpage">Activity Streams 2.0 Core</a> for a complete description of the
+                  <a href="#orderedcollectionpage-model">Activity Streams 2.0 Core</a> for a complete description of the
                   <code>OrderedCollectionPage</code> object.
                 </p>
               </td>
