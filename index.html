@@ -9214,48 +9214,74 @@ profile-URI   = URI</"></"></pre>
     <h2>Changelog</h2>
 
     <p>
-      The following notable changes have been made to this specification since
-      the 2016-12-15 candidate recommendations of the
-      <a href="https://www.w3.org/TR/2016/CR-activitystreams-core-20161215/#changelog">Core</a>
-      and <a href="https://www.w3.org/TR/2016/CR-activitystreams-vocabulary-20161215/#changelog">Vocabulary</a>
-      documents.
+      The following notable changes have been made since the
+      <a href="https://www.w3.org/TR/2017/REC-activitystreams-core-20170523/">Activity Streams 2.0</a>
+      and <a href="https://www.w3.org/TR/2017/REC-activitystreams-vocabulary-20170523/">Activity Vocabulary</a>
+      W3C Recommendations published on 23 May 2017.
     </p>
 
     <ul>
       <li>
         Combined the Activity Streams 2.0 Core and Vocabulary documents into a
-        single specification.
+        single specification and reorganized the appendices and acknowledgements.
       </li>
       <li>
-        Removed process sections, especially those noting exit criteria and
-        at-risk features.
+        Corrected the date-time ABNF so fractional seconds can only be specified
+        when seconds are present.
       </li>
       <li>
-        Updated Collection Paging to clarify additional
-        <code><a>CollectionPage</a></code> properties.
+        Corrected JSON-LD context examples and Compact URI processing guidance,
+        including the <code>@vocab</code> namespace and the use of
+        <code>@type</code> and <code>@id</code>.
       </li>
       <li>
-        Used better wording for summary as text representation.
+        Completed the <code><a>Link</a></code> property list in Model with
+        <code>nameMap</code>, <code>preview</code>, and <code>attributedTo</code>.
+        Added <code>altitude</code> to the <code><a>Object</a></code> and
+        <code>attributedTo</code> to the <code><a>Link</a></code> Vocabulary
+        property lists.
       </li>
       <li>
-        Updated context examples to include more realistic complex contexts.
+        Clarified that <code>to</code>, <code>bto</code>, <code>cc</code>, and
+        <code>bcc</code> can identify one or more audience entities.
       </li>
       <li>
-        Removed the four normative <code><a href="#relationship-prop">relationship</a></code> values for
-        lack of implementation. Changed examples to use terms from the
-        <a href="https://vocab.org/relationship/">Relationship</a> vocabulary.
+        Corrected examples to place image dimensions on
+        <code><a>Link</a></code> objects and remove unsupported
+        <code>summary</code> properties from <code><a>Link</a></code> and
+        <code><a>Mention</a></code> objects.
       </li>
       <li>
-        Fixed a typo in <code><a>deleted</a></code> range.
+        Corrected incomplete or invalid examples, including missing contexts
+        and <code><a>Link</a></code> types, numeric geographic coordinates,
+        UTC timestamps, and multiline JSON strings.
       </li>
       <li>
-        Added <code>datetime</code> and <code>boolean</code> to range of
-        <code><a>closed</a></code> property.
+        Specified that fragment identifiers for
+        <code>application/activity+json</code> are treated as in RDF syntaxes.
       </li>
       <li>
-        Set the domain of the <code><a>first</a></code>,
-        <code><a>last</a></code>, and <code><a>current</a></code> properties to
-        <code><a>Collection</a></code>.
+        Clarified microsyntax guidance: publishers are expected to use structured
+        vocabulary properties to communicate routing, categorization, and linking
+        information, and consumers are not expected to extract that information
+        by parsing <code>content</code>, <code>name</code>, or
+        <code>summary</code>.
+      </li>
+      <li>
+        Corrected grammatical errors in the <code>tag</code> definition.
+      </li>
+      <li>
+        Made the Vocabulary entries the canonical definitions, resolved
+        duplicate definitions, and exported definitions for other specifications.
+      </li>
+      <li>
+        Improved example captions and markup, property-list presentation, and
+        cross-references, and retained compatibility anchors.
+      </li>
+      <li>
+        Updated ReSpec configuration and publication metadata, replaced
+        hard-coded internal section references with automatic links, and updated
+        example and reference URLs to HTTPS.
       </li>
     </ul>
 
