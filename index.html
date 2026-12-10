@@ -100,6 +100,18 @@
       padding: 5px;
     }
 
+    ul.property-list {
+      list-style: none;
+      margin: 1em 0;
+      padding: 0;
+    }
+    .property-list > li {
+      display: inline;
+    }
+    .property-list > li + li::before {
+      content: " | ";
+    }
+
 .nanotabs > ul li { float:left; list-style:none; }
 .nanotabs > ul li a { display:block; padding:4px 6px; margin-right: 3px; border-left: 1px solid #b9ab2d; border-right: 1px solid #b9ab2d; border-top: 1px solid #b9ab2d; border-collapse: collapse; background:#fcfaee; color:#b9ab2d; font-family: sans-serif;
  text-decoration:none; }
@@ -210,7 +222,7 @@
         reserved terms that SHOULD NOT be used within Activity Streams 2.0
         documents. When encountered in an Activity Streams 2.0 document, they
         SHOULD be processed in accordance to the guidelines listed in
-        <a href="#activitystreams-1.0a"></a>
+        <a href="#activitystreams-1.0a"></a>.
       </p>
 
     </section>
@@ -623,38 +635,38 @@ as2-date-time    = full-date "T" as2-full-time
         common set of properties normatively defined by the
         <a href="#vocabulary">Activity Vocabulary</a>.
         These include:
-        <code>
-          <code><a href="#dfn-attachment">attachment</a></code> |
-          <code><a href="#dfn-attributedto">attributedTo</a></code> |
-          <code><a href="#dfn-audience">audience</a></code> |
-          <code><a href="#dfn-content">content</a></code> |
-          <code><a href="#dfn-context">context</a></code> |
-          <code><a href="#dfn-content">contentMap</a></code> |
-          <code><a href="#dfn-name">name</a></code> |
-          <code><a href="#dfn-name">nameMap</a></code> |
-          <code><a href="#dfn-endtime">endTime</a></code> |
-          <code><a href="#dfn-generator">generator</a></code> |
-          <code><a href="#dfn-icon">icon</a></code> |
-          <code><a href="#image-prop">image</a></code> |
-          <code><a href="#dfn-inreplyto">inReplyTo</a></code> |
-          <code><a href="#dfn-location">location</a></code> |
-          <code><a href="#dfn-preview">preview</a></code> |
-          <code><a href="#dfn-published">published</a></code> |
-          <code><a href="#dfn-replies">replies</a></code> |
-          <code><a href="#dfn-starttime">startTime</a></code> |
-          <code><a href="#dfn-summary">summary</a></code> |
-          <code><a href="#dfn-summary">summaryMap</a></code> |
-          <code><a href="#dfn-tag">tag</a></code> |
-          <code><a href="#dfn-updated">updated</a></code> |
-          <code><a href="#dfn-url">url</a></code> |
-          <code><a href="#dfn-to">to</a></code> |
-          <code><a href="#dfn-bto">bto</a></code> |
-          <code><a href="#dfn-cc">cc</a></code> |
-          <code><a href="#dfn-bcc">bcc</a></code> |
-          <code><a href="#dfn-mediatype">mediaType</a></code> |
-          <code><a href="#dfn-duration">duration</a></code>
-        </code>
       </p>
+      <ul class="property-list" role="list">
+        <li><code><a href="#dfn-attachment">attachment</a></code></li>
+        <li><code><a href="#dfn-attributedto">attributedTo</a></code></li>
+        <li><code><a href="#dfn-audience">audience</a></code></li>
+        <li><code><a href="#dfn-content">content</a></code></li>
+        <li><code><a href="#dfn-context">context</a></code></li>
+        <li><code><a href="#dfn-content">contentMap</a></code></li>
+        <li><code><a href="#dfn-name">name</a></code></li>
+        <li><code><a href="#dfn-name">nameMap</a></code></li>
+        <li><code><a href="#dfn-endtime">endTime</a></code></li>
+        <li><code><a href="#dfn-generator">generator</a></code></li>
+        <li><code><a href="#dfn-icon">icon</a></code></li>
+        <li><code><a href="#image-prop">image</a></code></li>
+        <li><code><a href="#dfn-inreplyto">inReplyTo</a></code></li>
+        <li><code><a href="#dfn-location">location</a></code></li>
+        <li><code><a href="#dfn-preview">preview</a></code></li>
+        <li><code><a href="#dfn-published">published</a></code></li>
+        <li><code><a href="#dfn-replies">replies</a></code></li>
+        <li><code><a href="#dfn-starttime">startTime</a></code></li>
+        <li><code><a href="#dfn-summary">summary</a></code></li>
+        <li><code><a href="#dfn-summary">summaryMap</a></code></li>
+        <li><code><a href="#dfn-tag">tag</a></code></li>
+        <li><code><a href="#dfn-updated">updated</a></code></li>
+        <li><code><a href="#dfn-url">url</a></code></li>
+        <li><code><a href="#dfn-to">to</a></code></li>
+        <li><code><a href="#dfn-bto">bto</a></code></li>
+        <li><code><a href="#dfn-cc">cc</a></code></li>
+        <li><code><a href="#dfn-bcc">bcc</a></code></li>
+        <li><code><a href="#dfn-mediatype">mediaType</a></code></li>
+        <li><code><a href="#dfn-duration">duration</a></code></li>
+      </ul>
 
       <p>
         All properties are optional (including the <code>id</code> and
@@ -762,7 +774,7 @@ as2-date-time    = full-date "T" as2-full-time
        <a id="fig-a-note-with-a-name-defined-by-the-author" data-no-link-to-dfn></a>
        <aside class="example">
          <p>
-           A note with a name defined by the author
+           A note with a name defined by the author.
         </p>
          <a id="ex11e-jsonld" data-no-link-to-dfn></a>
          <pre class="json">{
@@ -777,7 +789,7 @@ as2-date-time    = full-date "T" as2-full-time
          <a id="fig-a-note-with-an-automatically-generated-summary" data-no-link-to-dfn></a>
          <aside class="example">
            <p>
-             A note with an automatically-generated summary
+             A note with an automatically-generated summary.
           </p>
            <a id="ex11f-jsonld" data-no-link-to-dfn></a>
            <pre class="json">{
@@ -822,17 +834,19 @@ as2-date-time    = full-date "T" as2-full-time
         property. In addition, all <code>Link</code> instances share the
         following common set of optional properties as normatively defined by
         the <a href="#vocabulary">Activity Vocabulary</a>:
-          <code><a href="#dfn-id">id</a></code> |
-          <code><a href="#dfn-name">name</a></code> |
-          <code><a href="#dfn-name">nameMap</a></code> |
-          <code><a href="#dfn-hreflang">hreflang</a></code> |
-          <code><a href="#dfn-mediatype">mediaType</a></code> |
-          <code><a href="#dfn-rel">rel</a></code> |
-          <code><a href="#dfn-height">height</a></code> |
-          <code><a href="#dfn-width">width</a></code> |
-          <code><a href="#dfn-preview">preview</a></code> |
-          <code><a href="#dfn-attributedto">attributedTo</a></code>
       </p>
+      <ul class="property-list" role="list">
+        <li><code><a href="#dfn-id">id</a></code></li>
+        <li><code><a href="#dfn-name">name</a></code></li>
+        <li><code><a href="#dfn-name">nameMap</a></code></li>
+        <li><code><a href="#dfn-hreflang">hreflang</a></code></li>
+        <li><code><a href="#dfn-mediatype">mediaType</a></code></li>
+        <li><code><a href="#dfn-rel">rel</a></code></li>
+        <li><code><a href="#dfn-height">height</a></code></li>
+        <li><code><a href="#dfn-width">width</a></code></li>
+        <li><code><a href="#dfn-preview">preview</a></code></li>
+        <li><code><a href="#dfn-attributedto">attributedTo</a></code></li>
+      </ul>
 
       <p>
         For example, all <a data-lt="Object">Objects</a> can contain an
@@ -1067,13 +1081,15 @@ as2-date-time    = full-date "T" as2-full-time
         instances, <code>Activity</code> objects support the following
         additional properties defined by the
         <a href="#vocabulary">Vocabulary</a>:
-          <code><a href="#dfn-actor">actor</a></code> |
-          <code><a href="#object-prop">object</a></code> |
-          <code><a href="#dfn-target">target</a></code> |
-          <code><a href="#dfn-origin">origin</a></code> |
-          <code><a href="#dfn-result">result</a></code> |
-          <code><a href="#dfn-instrument">instrument</a></code>
       </p>
+      <ul class="property-list" role="list">
+        <li><code><a href="#dfn-actor">actor</a></code></li>
+        <li><code><a href="#object-prop">object</a></code></li>
+        <li><code><a href="#dfn-target">target</a></code></li>
+        <li><code><a href="#dfn-origin">origin</a></code></li>
+        <li><code><a href="#dfn-result">result</a></code></li>
+        <li><code><a href="#dfn-instrument">instrument</a></code></li>
+      </ul>
 
       <p>
         The <code>type</code> property is used to identify the type
@@ -1178,14 +1194,14 @@ as2-date-time    = full-date "T" as2-full-time
         In addition to the base properties inherited by all
         <code><a data-lt="Object">Objects</a></code>, all
         <code><a>Collection</a></code> types contain the additional properties:
-        <code>
-          <a href="#dfn-items">items</a> |
-          <a href="#dfn-totalitems">totalItems</a> |
-          <a href="#dfn-first">first</a> |
-          <a href="#dfn-last">last</a> |
-          <a href="#dfn-current">current</a>
-        </code>
       </p>
+      <ul class="property-list" role="list">
+        <li><code><a href="#dfn-items">items</a></code></li>
+        <li><code><a href="#dfn-totalitems">totalItems</a></code></li>
+        <li><code><a href="#dfn-first">first</a></code></li>
+        <li><code><a href="#dfn-last">last</a></code></li>
+        <li><code><a href="#dfn-current">current</a></code></li>
+      </ul>
 
       <p>
         The items within a <code><a>Collection</a></code> can be ordered or
@@ -1268,12 +1284,12 @@ as2-date-time    = full-date "T" as2-full-time
           <code><a>Collection</a></code> type and inherits all of it's
           properties. The following additional properties can also be
           specified:
-          <code>
-            <a href="#dfn-partof">partOf</a> |
-            <a href="#dfn-next">next</a> |
-            <a href="#dfn-prev">prev</a> |
-          </code>
         </p>
+        <ul class="property-list" role="list">
+          <li><code><a href="#dfn-partof">partOf</a></code></li>
+          <li><code><a href="#dfn-next">next</a></code></li>
+          <li><code><a href="#dfn-prev">prev</a></code></li>
+        </ul>
 
         <p>
           The <code>partOf</code> property identifies the
@@ -1731,7 +1747,7 @@ as2-date-time    = full-date "T" as2-full-time
     a defined prefix to simplify serialization. For instance, the URI
     <code>https://example.org/term</code> can be
     represented as <code>ex:term</code> by assigning the <code>ex:</code>
-    prefix the value of <code>https://example.org/</code>
+    prefix the value of <code>https://example.org/</code>.
   </p>
 
   <p>
@@ -1740,7 +1756,7 @@ as2-date-time    = full-date "T" as2-full-time
   </p>
 
   <a id="fig-a-json-ld-compact-uri-definition" data-no-link-to-dfn></a>
-  <aside class="example"><p>A JSON-LD Compact URI definition</p>
+  <aside class="example"><p>A JSON-LD Compact URI definition.</p>
 <pre class="json">{
   "@context": {
       "ex": "https://example.org/",
@@ -1756,7 +1772,7 @@ as2-date-time    = full-date "T" as2-full-time
     In this example, both the property name <code>term</code> and the value
     <code>ex:Foo</code> are Compact URIs. The property name <code>term</code>
     expands to <code>https://example.org/term</code> and the value
-    <code>ex:Foo</code> expands to <code>https://example.org/Foo</code>
+    <code>ex:Foo</code> expands to <code>https://example.org/Foo</code>.
   </p>
 
   <p>
@@ -1803,7 +1819,7 @@ as2-date-time    = full-date "T" as2-full-time
       </p>
 
       <a id="fig-a-simple-extended-object" data-no-link-to-dfn></a>
-      <aside class="example"><p>A simple extended Object</p>
+      <aside class="example"><p>A simple extended Object.</p>
 <pre class="json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
@@ -1980,35 +1996,35 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Properties:</td>
             <td>
-              <p>
-                <code><a>attachment</a></code> |
-                <code><a>attributedTo</a></code> |
-                <code><a>audience</a></code> |
-                <code><a data-lt="content-term">content</a></code> |
-                <code><a>context</a></code> |
-                <code><a>name</a></code> |
-                <code><a>endTime</a></code> |
-                <code><a>generator</a></code> |
-                <code><a>icon</a></code> |
-                <code><a href="#image-prop">image</a></code> |
-                <code><a>inReplyTo</a></code> |
-                <code><a>location</a></code> |
-                <code><a>preview</a></code> |
-                <code><a>published</a></code> |
-                <code><a>replies</a></code> |
-                <code><a>startTime</a></code> |
-                <code><a>summary</a></code> |
-                <code><a data-lt="tag-term">tag</a></code> |
-                <code><a>updated</a></code> |
-                <code><a>url</a></code> |
-                <code><a>to</a></code> |
-                <code><a>bto</a></code> |
-                <code><a>cc</a></code> |
-                <code><a>bcc</a></code> |
-                <code><a>mediaType</a></code> |
-                <code><a>duration</a></code> |
-                <code><a>altitude</a></code>
-              </p>
+              <ul class="property-list" role="list">
+                <li><code><a>attachment</a></code></li>
+                <li><code><a>attributedTo</a></code></li>
+                <li><code><a>audience</a></code></li>
+                <li><code><a data-lt="content-term">content</a></code></li>
+                <li><code><a>context</a></code></li>
+                <li><code><a>name</a></code></li>
+                <li><code><a>endTime</a></code></li>
+                <li><code><a>generator</a></code></li>
+                <li><code><a>icon</a></code></li>
+                <li><code><a href="#image-prop">image</a></code></li>
+                <li><code><a>inReplyTo</a></code></li>
+                <li><code><a>location</a></code></li>
+                <li><code><a>preview</a></code></li>
+                <li><code><a>published</a></code></li>
+                <li><code><a>replies</a></code></li>
+                <li><code><a>startTime</a></code></li>
+                <li><code><a>summary</a></code></li>
+                <li><code><a data-lt="tag-term">tag</a></code></li>
+                <li><code><a>updated</a></code></li>
+                <li><code><a>url</a></code></li>
+                <li><code><a>to</a></code></li>
+                <li><code><a>bto</a></code></li>
+                <li><code><a>cc</a></code></li>
+                <li><code><a>bcc</a></code></li>
+                <li><code><a>mediaType</a></code></li>
+                <li><code><a>duration</a></code></li>
+                <li><code><a>altitude</a></code></li>
+              </ul>
             </td>
           </tr>
   </tbody>
@@ -2058,17 +2074,17 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Properties:</td>
             <td>
-              <p>
-                <code><a>href</a></code> |
-                <code><a>rel</a></code> |
-                <code><a>mediaType</a></code> |
-                <code><a>name</a></code> |
-                <code><a>hreflang</a></code> |
-                <code><a>height</a></code> |
-                <code><a>width</a></code> |
-                <code><a>preview</a></code> |
-                <code><a>attributedTo</a></code>
-              </p>
+              <ul class="property-list" role="list">
+                <li><code><a>href</a></code></li>
+                <li><code><a>rel</a></code></li>
+                <li><code><a>mediaType</a></code></li>
+                <li><code><a>name</a></code></li>
+                <li><code><a>hreflang</a></code></li>
+                <li><code><a>height</a></code></li>
+                <li><code><a>width</a></code></li>
+                <li><code><a>preview</a></code></li>
+                <li><code><a>attributedTo</a></code></li>
+              </ul>
             </td>
           </tr>
   </tbody>
@@ -2119,14 +2135,14 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Properties:</td>
             <td>
-              <p>
-                <code><a data-lt="actor-term">actor</a></code> |
-                <code><a href="#object-prop">object</a></code> |
-                <code><a>target</a></code> |
-                <code><a>result</a></code> |
-                <code><a>origin</a></code> |
-                <code><a>instrument</a></code>
-              </p>
+              <ul class="property-list" role="list">
+                <li><code><a data-lt="actor-term">actor</a></code></li>
+                <li><code><a href="#object-prop">object</a></code></li>
+                <li><code><a>target</a></code></li>
+                <li><code><a>result</a></code></li>
+                <li><code><a>origin</a></code></li>
+                <li><code><a>instrument</a></code></li>
+              </ul>
 
               <p>
                 Inherits all properties from <code><a>Object</a></code>.
@@ -2233,13 +2249,13 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Properties:</td>
             <td>
-              <p>
-                <code><a>totalItems</a></code> |
-                <code><a>current</a></code> |
-                <code><a>first</a></code> |
-                <code><a>last</a></code> |
-                <code><a>items</a></code>
-              </p>
+              <ul class="property-list" role="list">
+                <li><code><a>totalItems</a></code></li>
+                <li><code><a>current</a></code></li>
+                <li><code><a>first</a></code></li>
+                <li><code><a>last</a></code></li>
+                <li><code><a>items</a></code></li>
+              </ul>
               <p>
                 Inherits all properties from <code><a>Object</a></code>.
               </p>
@@ -2342,11 +2358,11 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Properties:</td>
               <td>
-              <p>
-                <code><a>partOf</a></code> |
-                <code><a>next</a></code> |
-                <code><a>prev</a></code>
-              </p>
+              <ul class="property-list" role="list">
+                <li><code><a>partOf</a></code></li>
+                <li><code><a>next</a></code></li>
+                <li><code><a>prev</a></code></li>
+              </ul>
 
               <p>Inherits all properties from <code><a>Collection</a></code>.</p>
               </td>
@@ -2401,9 +2417,9 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Properties:</td>
               <td>
-              <p>
-                <code><a>startIndex</a></code>
-              </p>
+              <ul class="property-list" role="list">
+                <li><code><a>startIndex</a></code></li>
+              </ul>
 
               <p>
                 Inherits all properties from
@@ -3758,7 +3774,11 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Properties:</td>
               <td>
-                <p><code><a>oneOf</a></code> | <code><a>anyOf</a></code> | <code><a>closed</a></code></p>
+                <ul class="property-list" role="list">
+                  <li><code><a>oneOf</a></code></li>
+                  <li><code><a>anyOf</a></code></li>
+                  <li><code><a>closed</a></code></li>
+                </ul>
 
                 Inherits all properties from
                 <code><a>IntransitiveActivity</a></code>.
@@ -4064,9 +4084,11 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Properties:</td>
               <td>
-                <p><code><a>subject</a></code> |
-                <code><a href="#object-prop">object</a></code> |
-                <code><a href="#relationship-prop">relationship</a></code></p>
+                <ul class="property-list" role="list">
+                  <li><code><a>subject</a></code></li>
+                  <li><code><a href="#object-prop">object</a></code></li>
+                  <li><code><a href="#relationship-prop">relationship</a></code></li>
+                </ul>
                 <p>Inherits all properties from <code><a>Object</a></code>.</p>
               </td>
             </tr>
@@ -4374,14 +4396,14 @@ as2-date-time    = full-date "T" as2-full-time
               <td>Properties:</td>
               <td>
 
-                <p>
-                  <code><a>accuracy</a></code> |
-                  <code><a>altitude</a></code> |
-                  <code><a>latitude</a></code> |
-                  <code><a>longitude</a></code> |
-                  <code><a>radius</a></code> |
-                  <code><a>units</a></code>
-                </p>
+                <ul class="property-list" role="list">
+                  <li><code><a>accuracy</a></code></li>
+                  <li><code><a>altitude</a></code></li>
+                  <li><code><a>latitude</a></code></li>
+                  <li><code><a>longitude</a></code></li>
+                  <li><code><a>radius</a></code></li>
+                  <li><code><a>units</a></code></li>
+                </ul>
 
                 Inherits all properties from <code><a>Object</a></code>.
               </td>
@@ -4461,7 +4483,9 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Properties:</td>
               <td>
-                <p><code><a>describes</a></code></p>
+                <ul class="property-list" role="list">
+                  <li><code><a>describes</a></code></li>
+                </ul>
                 <p>Inherits all properties from <code><a>Object</a></code>.</p>
               </td>
             </tr>
@@ -4513,10 +4537,10 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Properties:</td>
               <td>
-                <p>
-                  <code><a>formerType</a></code> |
-                  <code><a>deleted</a></code>
-                </p>
+                <ul class="property-list" role="list">
+                  <li><code><a>formerType</a></code></li>
+                  <li><code><a>deleted</a></code></li>
+                </ul>
                 <p>Inherits all properties from <code><a>Object</a></code>.</p>
               </td>
             </tr>
@@ -4535,69 +4559,71 @@ as2-date-time    = full-date "T" as2-full-time
 
       <p>
         The common properties include:
-        <code><a>actor</a></code> |
-        <code><a>attachment</a></code> |
-        <code><a>attributedTo</a></code> |
-        <code><a>audience</a></code> |
-        <code><a>bcc</a></code> |
-        <code><a>bto</a></code> |
-        <code><a>cc</a></code> |
-        <code><a>context</a></code> |
-        <code><a>current</a></code> |
-        <code><a>first</a></code> |
-        <code><a>generator</a></code> |
-        <code><a>icon</a></code> |
-        <code><a>id</a></code> |
-        <code><a href="#image-prop">image</a></code> |
-        <code><a>inReplyTo</a></code> |
-        <code><a>instrument</a></code> |
-        <code><a>last</a></code> |
-        <code><a>location</a></code> |
-        <code><a>items</a></code> |
-        <code><a>oneOf</a></code> |
-        <code><a>anyOf</a></code> |
-        <code><a>closed</a></code> |
-        <code><a>origin</a></code> |
-        <code><a>next</a></code> |
-        <code><a href="#object-prop">object</a></code> |
-        <code><a>prev</a></code> |
-        <code><a>preview</a></code> |
-        <code><a>result</a></code> |
-        <code><a>replies</a></code> |
-        <code><a data-lt="tag-term">tag</a></code> |
-        <code><a>target</a></code> |
-        <code><a>to</a></code> |
-        <code><a>type</a></code> |
-        <code><a>url</a></code> |
-        <code><a>accuracy</a></code> |
-        <code><a>altitude</a></code> |
-        <code><a data-lt="content-term">content</a></code> |
-        <code><a>name</a></code> |
-        <code><a>duration</a></code> |
-        <code><a>height</a></code> |
-        <code><a>href</a></code> |
-        <code><a>hreflang</a></code> |
-        <code><a>partOf</a></code> |
-        <code><a>latitude</a></code> |
-        <code><a>longitude</a></code> |
-        <code><a>mediaType</a></code> |
-        <code><a>endTime</a></code> |
-        <code><a>published</a></code> |
-        <code><a>startTime</a></code> |
-        <code><a>radius</a></code> |
-        <code><a>rel</a></code> |
-        <code><a>startIndex</a></code> |
-        <code><a>summary</a></code> |
-        <code><a>totalItems</a></code> |
-        <code><a>units</a></code> |
-        <code><a>updated</a></code> |
-        <code><a>width</a></code> |
-        <code><a>subject</a></code> |
-        <code><a href="#relationship-prop">relationship</a></code> |
-        <code><a>describes</a></code> |
-        <code><a>formerType</a></code> |
-        <code><a>deleted</a></code>
       </p>
+      <ul class="property-list" role="list">
+        <li><code><a>actor</a></code></li>
+        <li><code><a>attachment</a></code></li>
+        <li><code><a>attributedTo</a></code></li>
+        <li><code><a>audience</a></code></li>
+        <li><code><a>bcc</a></code></li>
+        <li><code><a>bto</a></code></li>
+        <li><code><a>cc</a></code></li>
+        <li><code><a>context</a></code></li>
+        <li><code><a>current</a></code></li>
+        <li><code><a>first</a></code></li>
+        <li><code><a>generator</a></code></li>
+        <li><code><a>icon</a></code></li>
+        <li><code><a>id</a></code></li>
+        <li><code><a href="#image-prop">image</a></code></li>
+        <li><code><a>inReplyTo</a></code></li>
+        <li><code><a>instrument</a></code></li>
+        <li><code><a>last</a></code></li>
+        <li><code><a>location</a></code></li>
+        <li><code><a>items</a></code></li>
+        <li><code><a>oneOf</a></code></li>
+        <li><code><a>anyOf</a></code></li>
+        <li><code><a>closed</a></code></li>
+        <li><code><a>origin</a></code></li>
+        <li><code><a>next</a></code></li>
+        <li><code><a href="#object-prop">object</a></code></li>
+        <li><code><a>prev</a></code></li>
+        <li><code><a>preview</a></code></li>
+        <li><code><a>result</a></code></li>
+        <li><code><a>replies</a></code></li>
+        <li><code><a data-lt="tag-term">tag</a></code></li>
+        <li><code><a>target</a></code></li>
+        <li><code><a>to</a></code></li>
+        <li><code><a>type</a></code></li>
+        <li><code><a>url</a></code></li>
+        <li><code><a>accuracy</a></code></li>
+        <li><code><a>altitude</a></code></li>
+        <li><code><a data-lt="content-term">content</a></code></li>
+        <li><code><a>name</a></code></li>
+        <li><code><a>duration</a></code></li>
+        <li><code><a>height</a></code></li>
+        <li><code><a>href</a></code></li>
+        <li><code><a>hreflang</a></code></li>
+        <li><code><a>partOf</a></code></li>
+        <li><code><a>latitude</a></code></li>
+        <li><code><a>longitude</a></code></li>
+        <li><code><a>mediaType</a></code></li>
+        <li><code><a>endTime</a></code></li>
+        <li><code><a>published</a></code></li>
+        <li><code><a>startTime</a></code></li>
+        <li><code><a>radius</a></code></li>
+        <li><code><a>rel</a></code></li>
+        <li><code><a>startIndex</a></code></li>
+        <li><code><a>summary</a></code></li>
+        <li><code><a>totalItems</a></code></li>
+        <li><code><a>units</a></code></li>
+        <li><code><a>updated</a></code></li>
+        <li><code><a>width</a></code></li>
+        <li><code><a>subject</a></code></li>
+        <li><code><a href="#relationship-prop">relationship</a></code></li>
+        <li><code><a>describes</a></code></li>
+        <li><code><a>formerType</a></code></li>
+        <li><code><a>deleted</a></code></li>
+      </ul>
 
       <p>
         The "Domain" indicates the type of Object the property term applies to.
