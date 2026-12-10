@@ -8129,13 +8129,14 @@ profile-URI   = URI</"></"></pre>
         particular audience using the <code><a>audience</a></code> property.
       </p>
 
+      <aside class="example">
       <p>
         For instance, the following shows two related activities that share
         a common <code>context</code> and <code>audience</code>:
       </p>
 
       <a id="ex194-jsonld" data-no-link-to-dfn></a>
-      <pre class="example highlight json">{
+      <pre class="highlight json">{
  "@context": "https://www.w3.org/ns/activitystreams",
  "summary": "Activities in Project XYZ",
  "type": "Collection",
@@ -8179,6 +8180,7 @@ profile-URI   = URI</"></"></pre>
    }
  ]
 }</pre>
+      </aside>
 
     </section>
 
@@ -8197,6 +8199,7 @@ profile-URI   = URI</"></"></pre>
      to allow representation of Collections of relationships.
    </p>
 
+   <aside class="example">
    <p>
      For instance, many social systems have a notion of a "friends list".
      These are the collection of individuals that are directly connected
@@ -8211,7 +8214,7 @@ profile-URI   = URI</"></"></pre>
    </p>
 
    <a id="ex180-jsonld" data-no-link-to-dfn></a>
-   <pre class="example highlight json">{
+   <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Sally's friends list",
   "type": "Collection",
@@ -8244,6 +8247,7 @@ profile-URI   = URI</"></"></pre>
     }
   ]
 }</pre>
+   </aside>
 
    <p>
      The <code><a href="#relationship-prop">relationship</a></code>
@@ -8265,6 +8269,10 @@ profile-URI   = URI</"></"></pre>
      in certain situations, their use within the Activity Streams
      vocabulary to describe relationships provides a straightforward
      mechanism of describing changes to an individual's social graph.
+   </p>
+
+   <aside class="example">
+   <p>
      For instance, to indicate that Sally has created a
      new relationship to user Matt, an implementer can use the
      <code><a>Relationship</a></code> object together with the
@@ -8272,7 +8280,7 @@ profile-URI   = URI</"></"></pre>
    </p>
 
    <a id="ex181-jsonldb" data-no-link-to-dfn></a>
-   <pre class="example highlight json">{
+   <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Sally became a friend of Matt",
   "type": "Create",
@@ -8285,6 +8293,7 @@ profile-URI   = URI</"></"></pre>
     "startTime": "2015-04-21T12:34:56Z"
   }
 }</pre>
+   </aside>
 
    <p>
      Additionally, modeling the relationship in this way allows
@@ -8315,6 +8324,7 @@ profile-URI   = URI</"></"></pre>
        and the established relationship becomes visible in either user's
        "friends list".
      </p>
+     <aside class="example">
      <p>
        The initial "friend request" can be modeled by composing the
        <code><a>Offer</a></code> and <code><a>Relationship</a></code>
@@ -8322,7 +8332,7 @@ profile-URI   = URI</"></"></pre>
      </p>
 
      <a id="ex187-jsonld" data-no-link-to-dfn></a>
-     <pre class="example highlight json">{
+     <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "id": "https://example.org/connection-requests/123",
   "summary": "Sally requested to be a friend of John",
@@ -8338,7 +8348,9 @@ profile-URI   = URI</"></"></pre>
   },
   "target": "acct:john@example.org"
 }</pre>
+     </aside>
 
+     <aside class="example">
      <p>
        Assuming the "friend request" is accepted, the remaining steps
        in this common application scenario can be represented as a
@@ -8346,7 +8358,7 @@ profile-URI   = URI</"></"></pre>
      </p>
 
      <a id="ex188-jsonld" data-no-link-to-dfn></a>
-     <pre class="example highlight json">{
+     <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Sally and John's relationship history",
   "type": "Collection",
@@ -8408,6 +8420,7 @@ profile-URI   = URI</"></"></pre>
     }
   ]
 }</pre>
+     </aside>
 
      <p>
        As illustrated in this example, accepting the "friend request"
@@ -8456,30 +8469,34 @@ profile-URI   = URI</"></"></pre>
      implementations.
    </p>
 
+   <aside class="example">
    <p>
      The <code>Place</code> object is intentionally flexible. It can,
      for instance, be used to identify a location simply by name:
    </p>
 
    <a id="ex182-jsonldb" data-no-link-to-dfn></a>
-   <pre class="example highlight json">{
+   <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Place",
   "name": "San Francisco, CA"
 }</pre>
+   </aside>
 
+   <aside class="example">
    <p>
      Or, by <code><a>longitude</a></code> and <code><a>latitude</a></code>:
    </p>
 
    <a id="ex183-jsonld" data-no-link-to-dfn></a>
-   <pre class="example highlight json">{
+   <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Place",
   "name": "San Francisco, CA",
   "longitude": 122.4167,
   "latitude": 37.7833
 }</pre>
+   </aside>
 
    <p>
      The <code>Place</code> object can also describe an area around a
@@ -8506,19 +8523,21 @@ profile-URI   = URI</"></"></pre>
      types of inquiries.
    </p>
 
+   <aside class="example">
    <p>
      For instance, simple open-ended questions similar to those posted to
      crowd-sourced question and answer websites:
    </p>
 
    <a id="ex189-jsonld" data-no-link-to-dfn></a>
-   <pre class="example highlight json">{
+   <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "name": "A question about robots",
   "id": "https://help.example.org/question/1",
   "type": "Question",
   "content": "I'd like to build a robot to feed my cat. Should I use Arduino or Raspberry Pi?"
 }</pre>
+   </aside>
 
    <p>
      Multiple-choice questions or "polls" are also supported using either the
@@ -8623,13 +8642,14 @@ profile-URI   = URI</"></"></pre>
       negate out the prior "like".
    </p>
 
+   <aside class="example">
    <p>
      The appropriate interpretation for the following is that Sally first
      liked, then later disliked John's note:
    </p>
 
    <a id="ex193-jsonld" data-no-link-to-dfn></a>
-   <pre class="example highlight json">{
+   <pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "History of John's note",
   "type": "Collection",
@@ -8664,16 +8684,21 @@ profile-URI   = URI</"></"></pre>
     }
   ]
  }</pre>
+   </aside>
 
   <p>
     The <code><a>Undo</a></code> activity type is defined to provide the
-    specific ability to undo or cancel out a prior activity. The appropriate
-    interpretation for the following, then, is that Sally liked John's note
-    at one point but has explicitly redacted that like later on.
+    specific ability to undo or cancel out a prior activity.
+  </p>
+
+  <aside class="example">
+  <p>
+    The appropriate interpretation for the following, then, is that Sally
+    liked John's note at one point but has explicitly redacted that like later on.
   </p>
 
   <a id="ex193b-jsonld" data-no-link-to-dfn></a>
-  <pre class="example highlight json">{
+  <pre class="highlight json">{
  "@context": "https://www.w3.org/ns/activitystreams",
  "summary": "History of John's note",
  "type": "Collection",
@@ -8702,6 +8727,7 @@ profile-URI   = URI</"></"></pre>
    }
  ]
 }</pre>
+  </aside>
 
   <p>
     The end result of the former example is that Sally has indicated that she
@@ -8754,13 +8780,14 @@ profile-URI   = URI</"></"></pre>
     has been created.
   </p>
 
+  <aside class="example">
   <p>
     The following illustrates an equivalent Activity Streams
     <code><a>Note</a></code> object:
   </p>
 
 <a id="ex196-jsonld" data-no-link-to-dfn></a>
-<pre class="example highlight json">{
+<pre class="highlight json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "name": "A thank-you note",
   "type": "Note",
@@ -8775,6 +8802,7 @@ profile-URI   = URI</"></"></pre>
     "name": "#givingthanks"
   }
 }</pre>
+</aside>
 
   <p>
     The <code>to</code> property indicates that the user "@sally" is
@@ -8821,14 +8849,19 @@ profile-URI   = URI</"></"></pre>
   <p>
     The <code><a>origin</a></code> and <code><a>target</a></code> properties
     of an Activity respectively identify the entities <em>from</em> which and
-    <em>to</em> which the action is directed. For instance, in the English
+    <em>to</em> which the action is directed.
+  </p>
+
+  <aside class="example">
+  <p>
+    For instance, in the English
     statement, "Sally moved the file from Folder A to Folder B", the
     <code>origin</code> is "Folder A" and the <code>target</code> is
     "Folder B". This activity is illustrated in the example below:
   </p>
 
   <a id="ex198-jsonld" data-no-link-to-dfn></a>
-  <pre class="example highlight json">{
+  <pre class="highlight json">{
     "@context": "https://www.w3.org/ns/activitystreams",
     "summary": "Sally moved the sales figures from Folder A to Folder B",
     "type": "Move",
@@ -8846,6 +8879,7 @@ profile-URI   = URI</"></"></pre>
       "name": "Folder B"
     }
   }</pre>
+  </aside>
 
   <p>
     The <code>origin</code> property is applicable to any type of activity
