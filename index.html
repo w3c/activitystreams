@@ -313,7 +313,7 @@
               Document providing a context as a string.
             </p>
             <div id="ex1-context" style="display: block;">
-              <pre class="example json">
+              <pre class="json">
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "A note",
@@ -333,7 +333,7 @@
               Document providing context as an object using the <code>@vocab</code> keyword and a prefix for extension terms.
             </p>
             <div id="ex2-context" style="display: block;">
-              <pre class="example json">
+              <pre class="json">
 {
   "@context": {
      "@vocab": "https://www.w3.org/ns/activitystreams#",
@@ -359,7 +359,7 @@
               Document providing context as an array, and including an alias for an additional term.
             </p>
             <div id="ex3-context" style="display: block;">
-            <pre class="example json">
+            <pre class="json">
 {
   "@context": [
      "https://www.w3.org/ns/activitystreams",
@@ -464,7 +464,7 @@ as2-date-time    = full-date "T" as2-full-time
     'https://example.org/foo.jpg'</code>.  No additional detail is given.
   </p>
 <div id="ex1-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin created an image",
   "type": "Create",
@@ -488,7 +488,7 @@ as2-date-time    = full-date "T" as2-full-time
         Vocabulary</a>.
       </p>
 <div id="ex2-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin added an article to his blog",
   "type": "Add",
@@ -531,7 +531,7 @@ as2-date-time    = full-date "T" as2-full-time
       </p>
 
 <div id="ex3-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin's recent activities",
   "type": "Collection",
@@ -706,7 +706,7 @@ as2-date-time    = full-date "T" as2-full-time
   </p>
 
 <div id="ex4-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "id": "https://example.org/foo",
   "type": "Note",
@@ -751,7 +751,7 @@ as2-date-time    = full-date "T" as2-full-time
 
      <aside class="example"><p>An Object that is both a <code>Place</code> and a <code>gr:Location</code>:</p>
 <div id="ex6-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {
@@ -801,7 +801,7 @@ as2-date-time    = full-date "T" as2-full-time
            A note with a name defined by the author
         </p>
          <div id="ex11e-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Note",
   "id": "https://example.org/note/123",
@@ -816,7 +816,7 @@ as2-date-time    = full-date "T" as2-full-time
              A note with an automatically-generated summary
           </p>
            <div id="ex11f-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Note",
   "id": "https://example.org/note/124",
@@ -887,7 +887,7 @@ as2-date-time    = full-date "T" as2-full-time
       metadata, a direct association can be expressed as a JSON string
       containing an absolute IRI.</p>
 <div id="ex12-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -902,7 +902,7 @@ as2-date-time    = full-date "T" as2-full-time
         content type of the referenced resource) a <a>Link</a> can be used:
       </p>
 <div id="ex13-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -929,7 +929,7 @@ as2-date-time    = full-date "T" as2-full-time
         mix of strings and <a>Link</a>s can be used:
       </p>
 <div id="ex14-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -976,7 +976,7 @@ as2-date-time    = full-date "T" as2-full-time
 
       <aside class="example">
 <div id="ex15-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Application",
   "id": "https://example.org/application/123",
@@ -1046,7 +1046,7 @@ as2-date-time    = full-date "T" as2-full-time
 
       <aside class="example"><p>An Activity with a Person actor extended with VCard properties:</p>
 <div id="ex17-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {"vcard": "http://www.w3.org/2006/vcard/ns#"}
@@ -1117,7 +1117,7 @@ as2-date-time    = full-date "T" as2-full-time
 
       <aside class="example"><p>The following example illustrates a simple Activity:</p>
 <div id="ex19-jsonld" style="display: block;">
-<pre class="example json"><code>{
+<pre class="json"><code>{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Joe liked a note",
   "type": "Like",
@@ -1161,7 +1161,7 @@ as2-date-time    = full-date "T" as2-full-time
        <code><a href="#dfn-like">Like</a></code>
        and a <code>http://schema.org/LikeAction</code>:</p>
 <div id="ex20-jsonld" style="display: block;">
-<pre class="example json"><code>{
+<pre class="json"><code>{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Joe liked a note",
   "type": ["Like", "http://schema.org/LikeAction"],
@@ -1234,7 +1234,7 @@ as2-date-time    = full-date "T" as2-full-time
           The following is a simple unordered collection:
         </p>
 <div id="ex21-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Object history",
   "type": "Collection",
@@ -1260,7 +1260,7 @@ as2-date-time    = full-date "T" as2-full-time
           The following is a simple ordered collection:
         </p>
 <div id="ex22-jsonld" style="display: block;">
-<pre class="example json">
+<pre class="json">
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Object history",
@@ -1384,7 +1384,7 @@ as2-date-time    = full-date "T" as2-full-time
           The following is a simple unordered collection with paging:
         </p>
 <div id="ex21b-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Sally's recent activities",
   "type": "Collection",
@@ -1446,7 +1446,7 @@ as2-date-time    = full-date "T" as2-full-time
       <aside class="example">
         <p>A single name String value without language information:</p>
 <div id="ex7-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Object",
   <b>"name": "This is the title"</b>
@@ -1457,7 +1457,7 @@ as2-date-time    = full-date "T" as2-full-time
       <aside class="example">
         <p>Multiple, language-specific values:</p>
 <div id="ex8-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Object",
   <b>"nameMap": {
@@ -1496,7 +1496,7 @@ as2-date-time    = full-date "T" as2-full-time
       <aside class="example">
         <p>Using the <code>"und"</code> language tag:</p>
 <div id="ex11b-jsonld" style="display: block;">
-<pre class="example json">
+<pre class="json">
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Object",
@@ -1525,7 +1525,7 @@ as2-date-time    = full-date "T" as2-full-time
             <code>@context</code>:
           </p>
         <div id="ex11c-jsonld" style="display: block;">
-        <pre class="example json">{
+        <pre class="json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {
@@ -1708,14 +1708,14 @@ as2-date-time    = full-date "T" as2-full-time
       </p>
 
         <aside class="example"><p>GeoJSON Point Coordinates:</p>
-<pre class="example json">{
+<pre class="json">{
   "type": "Point",
   "coordinates": [36.74, -119.77]
 }</pre></aside>
 
         <aside class="example"><p>The Equivalent <code>Place</code> alternative:</p>
 <div id="ex23-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "name": "Fresno, California",
   "type": "Place",
@@ -1726,7 +1726,7 @@ as2-date-time    = full-date "T" as2-full-time
 </aside>
 
 <aside class="example"><p>GeoJSON Polygon Coordinates:</p>
-<pre class="example json">{
+<pre class="json">{
   "type": "Polygon",
   "coordinates": [
     [
@@ -1741,7 +1741,7 @@ as2-date-time    = full-date "T" as2-full-time
 
         <aside class="example"><p>The Equivalent GeoSparql Well-Known-Text alternative:</p>
 <div id="ex24-jsonld" style="display: block;">
-<pre class="example json">{
+<pre class="json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {"gsp": "http://www.opengis.net/ont/geosparql"}
@@ -1771,7 +1771,7 @@ as2-date-time    = full-date "T" as2-full-time
   </p>
 
   <aside class="example"><p>A JSON-LD Compact URI definition</p>
-<pre class="example json">{
+<pre class="json">{
   "@context": {
       "ex": "https://example.org/",
       "term": {
@@ -1833,7 +1833,7 @@ as2-date-time    = full-date "T" as2-full-time
       </p>
 
       <aside class="example"><p>A simple extended Object</p>
-<pre class="example json">{
+<pre class="json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {"foo": "https://example.org/foo"}
@@ -1868,7 +1868,7 @@ as2-date-time    = full-date "T" as2-full-time
       </p>
 
       <aside class="example"><p>The reserialized compacted form:</p>
-<pre class="example json">{
+<pre class="json">{
   "@context": "https://www.w3.org/ns/activitystreams",
   "type": "Note",
   "content": "This is a simple note",
@@ -8098,7 +8098,7 @@ profile-URI   = URI</"></"></pre>
 
      <aside class="example"><p>A series of activities; creating, editing, and deleting a note.</p>
 <div id="ex27-jsonld" style="display: block;">
-  <pre class="example json">{
+  <pre class="json">{
   "@context": [
     "https://www.w3.org/ns/activitystreams",
     {
@@ -8912,7 +8912,7 @@ profile-URI   = URI</"></"></pre>
   </p>
 
   <aside class="example"><p>A simple note with a mention an a hashtag:</p>
-<pre class="example json"> "Thank you @sally for all your hard work! #givingthanks" </pre></aside>
+<pre class="json"> "Thank you @sally for all your hard work! #givingthanks" </pre></aside>
 
   <p>
     A typical social software implementation would typically render such a
