@@ -122,18 +122,6 @@
       with vocabularies that detail the structure of activities, and define
       specific types of activities.
     </p>
-
-    <section id="authorsnote" class="informative">
-      <h2>Author's Note</h2>
-      <p>
-        This draft is heavily influenced by the JSON Activity
-        Streams 1.0 specification originally co-authored by Martin
-        Atkins, Will Norris, Chris Messina, Monica Wilkinson, Rob Dolin and
-        James Snell.  The author is very thankful for their significant
-        contributions and gladly stands on their shoulders.  Some portions of
-        the original text of Activity Streams 1.0 are used in this document.
-      </p>
-    </section>
   </section>
 
   <section id="sotd">
@@ -7737,309 +7725,7 @@ profile-URI   = URI</"></"></pre>
 
   </section>
 
-  <section class="appendix">
-
-    <h2>Acknowledgements</h2>
-
-    <p>
-      The Activity Streams 2.0 specification is a product of the W3C
-      Social Web Working Group. The editors thank all of the Working
-      Group members who contributed to the conversations, issues and
-      testing that helped shape the current specification.
-    </p>
-
-    <p>
-     The editor's also wish to thank all of those who contributed to
-     Activity Streams prior to the specification being picked up as a
-     contribution to the W3C Social Web Working Group. Activity Streams 1.0
-     was a community driven effort and the specification would not be where it
-     is today without the earlier contributions from the community, including,
-     but not limited to: Abdul Qabiz, Adina Levin, Adrian Chan,
-     Adriana Javier, Alan Hoffman, Alex Kessinger, Alexander Ovchinnikov,
-     Alexander Zhuravlev, Alexandre Loureiro Solleiro, Amy Walgenbach,
-     Andres Vidal, Angel Robert Marquez, Ari Steinberg, Arjan
-     Scherpenisse, Arne Roomann-Kurrik, Beau Lebens, Ben Hedrington, Ben
-     Metcalfe, Ben Werdmuller, Benjamin Goering, Bill de hOra, Bo Xing,
-     Bob Aman, Bob Wyman, Brett Slatkin, Brian Walsh, Brynn Evans, Charlie
-     Cauthen, Chris Chabot, Chris Messina, Chris Toomey, Christian
-     Crumlish, Dan Brickley, Dan Scott, Daniel Chapman, Danny Ayers, Dare
-     Obasanjo, Darren Bounds, David Cramer, David Nelson, David Recordon,
-     DeWitt Clinton, Douglas Pearce, Ed Summers, Elias Bizannes, Elisabeth
-     Norris, Eric Marcoullier, Eric Woods, Evan Prodromou, Gee-Hsien
-     Chuang, Greg Biggers, Gregory Foster, Henry Saputra, Hillary Madsen,
-     Howard Liptzin, Hung Tran, Ian Kennedy, Ian Mulvany, Ivan Pulleyn,
-     Jacob Kim, James Falkner, James Pike, James Walker, Jason Kahn, Jason
-     Kantz, Jeff Kunins, Jeff Martin, Jian Lin, Johannes Ernst, John
-     Panzer, Jon Lebkowsky, Jon Paul Davies, Jonathan Coffman, Jonathan
-     Dugan, Joseph Boyle, Joseph Holsten, Joseph Smarr, Josh Brewer, Jud
-     Valeski, Julien Chaumond, Julien Genestoux, Jyri Engestroem, Kaliya
-     Hamlin, Kevin Marks, Laurent Eschenauer, Laurie Voss, Leah Culver,
-     Libby Miller, Manu Mukerji, Mark Weitzel, Marko Degenkolb, Marshall
-     Kirkpatrick, Martin Atkins, Martin Svensson, Marty Alchin, Mary
-     Hoder, Matt Leventi, Matt Wilkinson, Matthias Mueller-Prove, Max
-     Engel, Max Wegmueller, Melvin Carvalho, Michael Buckbee, Michael
-     Chan, Michael Richardson, Michael Sullivan, Mike Macgirvin, Mislav
-     Marohni&#x107;, Mo Jangda, Monica Wilkinson, Nate Benes, NeilFred
-     Picciotto, Nick Howard, Nick Lothian, Nissan Dookeran, Nitya
-     Narasimhan, Pablo Martin, Padraic Brady, Pat Cappelaere, Patrick
-     Aljord, Peter Ferne, Peter Reiser, Peter Saint-Andre, Phil Wolff,
-     Philip (flip) Kromer, Richard Cunningham, Richard Zhao, Rick
-     Severson, Robert Hall, Robert Langbert, Robert Dolin, Robin Cover,
-     Ryan Boyd, Sam Sethi, Scott Raymond, Scott Seely, Simon Grant, Simon
-     Wistow, Stephen Garcia, Stephen Sisk, Stephen Paul Weber, Steve Ivy,
-     Steve Midgley, Steven Livingstone-Perez, Sylvain Carle, Sylvain
-     Hellegouarch, Tantek &#xC7;elik, Tatu Saloranta, Tim Moore, Timothy Young,
-     Todd Barnard, Tosh Meston, Tyler Gillies, Will Norris, Zach Copley,
-     Laurent-Walter Goix, Matthew Marum, Andy Smith, and Zach Shepherd.
-   </p>
-
-  </section>
-
-  <section id="activitystreams-1.0a" class="appendix informative">
-
-    <h2>Deprecated Activity Streams 1.0 Syntax</h2>
-
-    <p>
-      Note: While this appendix sections is non-normative, it uses normative
-      terms such as MUST. Where used, the meaning is to indicate what would
-      be required to properly implement the Activity Streams 1.0 backwards
-      compatibility model described in this appendix if an implementer chose
-      to do so.
-    </p><p>
-
-    </p><p>
-      While the syntax defined by this specification diverges from
-      that defined by JSON Activity Streams 1.0, the fundamental model
-      defined by that original specification remains intact. Specific
-      processing rules are defined by
-      this specification that allow existing Activity Streams 1.0
-      documents to be mapped to and processed as an Activity Streams 2.0
-      document.
-    </p>
-
-    <p>
-      The JSON syntax defined by this specification differs somewhat from
-      that defined in the original JSON Activity Streams 1.0
-      [[AS1]] specification in ways that are not backwards
-      compatible.  Implementations can choose to continue supporting the
-      JSON Activity Streams 1.0 syntax but ought consider it to be
-      deprecated.  This means that while implementations can continue to
-      consume the 1.0 syntax, they should not output the 1.0 syntax unless
-      specifically interacting with older non-2.0 compliant
-      implementations.
-    </p>
-
-    <p>
-      Specifically:
-    </p>
-
-    <ol>
-    <li>
-      Implementations can use the "<code>application/stream+json</code>" MIME
-      media type when producing a JSON serialization using the Activity
-      Streams 1.0 syntax, and "<code>application/activity+json</code>"
-      when producing a serialization conforming to the 2.0 syntax.
-    </li>
-    <li>
-      Implementations that process serializations identified using either
-      the "<code>application/stream+json</code>" or the more
-      generic "<code>application/json</code>" MIME media type MUST follow
-      the syntax and processing rules set by [[AS1]].  The 2.0
-      syntax and processing rules apply only when handling
-      serializations using the "<code>application/activity+json</code>" media
-      type.
-    </li>
-    <li>
-      When processing Activity Streams 1.0 documents using a JSON-LD
-      processing model, implementations can use the special AS 1.0 to AS 2.0
-      expansion @context definition provided
-      <a href="https://www.w3.org/ns/activitystreams1-context.jsonld">here</a> to produce
-      the JSON-LD expanded representation. Refer to the
-      <a href="https://www.w3.org/TR/json-ld-api/#expansion-algorithms">JSON-LD
-      Processing Algorithms and API</a> for details.
-    </li>
-    <li>
-      When processing Activity Streams 1.0 documents and converting those to
-      2.0, implementations ought to treat <code>id</code> as an alias for the
-      JSON-LD <code>@id</code> key word; and the <code>objectType</code> and
-      <code>verb</code> properties as aliases for the JSON-LD
-      <code>@type</code> keyword.
-    </li>
-    <li>
-      Activity Streams 1.0 uses the <code>displayName</code> property which
-      has been renamed to <code>name</code> in Activity Streams 2.0.
-      Implementations ought to treat <code>displayName</code> as an alias
-      for <code>name</code>.
-    </li>
-    <li>
-      Activity Streams 1.0 uses the <code>title</code> property which has
-      been dropped from Activity Streams 2.0. Implementations processing
-      Activity Streams 1.0 documents as Activity Streams 2.0 ought to treat
-      instances of the <code>title</code> property as an extension.
-    </li>
-    <li>
-      This document redefines the
-      <code><a href="#dfn-content">content</a></code> and
-      <code><a href="#dfn-summary">summary</a></code>
-      properties as natural language values which means their values can be expressed
-      as either a string or an object mapping language tags to string values.
-      In the 1.0 syntax, these are expressed solely as String values.  Because
-      the 1.0 values are a valid subset allowed by this specification,
-      implementations are not required to take any specific action to continue
-      supporting those values.
-    </li>
-    <li>
-      This document redefines a large number of common properties
-      defined originally as Objects in 1.0 as either
-      <a data-lt="Object">Objects</a> or <a data-lt="Link">Links</a>. The JSON-LD
-      serialization allows such property values to be expressed as either an
-      IRI String, an JSON object, or an Array of IRI Strings and JSON objects.
-      Because the 1.0 values are a valid subset allowed by this specification,
-      existing implementations are not required to take any specific action to
-      continue supporting those values.
-    </li>
-    <li>
-      This specification deprecates the <code>upstreamDuplicates</code> and
-      <code>downstreamDuplicates</code> properties defined by Activity Streams
-      1.0 and does not provide a replacement. This is due largely to lack of any
-      reasonable implementation evidence. While the
-      <code>upstreamDuplicates</code> and <code>downstreamDuplicates</code>
-      properties MAY continue to be used, implementations SHOULD avoid them.
-    </li>
-    <li>
-      In Activity Streams 1.0, the "<code>post</code>" verb was defined to
-      describe the action of both creating an object and "posting" or uploading
-      it to a service. This specification replaces the "<code>post</code>" verb
-      with separate
-      <code><a href="#dfn-create">Create</a></code> and
-      <code><a href="#dfn-add">Add</a></code>
-      Activity types. When processing Activity Streams 1.0 documents and
-      converting those into 2.0, implementations SHOULD treat instances of the
-      "<code>post</code>" verb as equivalent to
-      <code><a href="#dfn-create">Create</a></code>
-      <i>if there is no <code>target</code> property specified</i>; and
-      equivalent to
-      <code><a href="#dfn-add">Add</a></code>
-      <i>if there is a <code>target</code> property specified</i>.
-    </li>
-    </ol>
-
-    <p>
-      By following these guidelines, all JSON Activity Streams 1.0
-      serializations can be processed successfully by 2.0 implementations.
-    </p>
-
-  </section>
-
-  <section class="appendix informative">
-    <h2>Example using Multiple Vocabularies</h2>
-
-    <p>
-        It is possible use multiple vocabularies to cover particular
-        characteristics of the activities like data provenance and annotations,
-        which can compliment the Activity Vocabulary. For example: Eric writes a
-        short note to be shared with his followers. After posting the note, he
-        notices a spelling error. He edits the note and re-posts it. Later, Eric
-        decides that the information in the note is incorrect. He deletes the
-        note.
-    </p>
-
-     <a id="fig-a-series-of-activities-creating-editing-and-deleting-a-note" data-no-link-to-dfn></a>
-     <aside class="example"><p>A series of activities; creating, editing, and deleting a note.</p>
-<a id="ex27-jsonld" data-no-link-to-dfn></a>
-<pre class="json">{
-  "@context": [
-    "https://www.w3.org/ns/activitystreams",
-    {
-      "oa": "http://www.w3.org/ns/oa#",
-      "prov": "http://www.w3.org/ns/prov#",
-      "dcterms": "http://purl.org/dc/terms/",
-      "dcterms:created": {
-        "@id": "dcterms:created",
-        "@type": "xsd:dateTime"
-      }
-    }
-  ],
-  "summary": "Editing history of a note",
-  "type": "Collection",
-  "items": [
-    {
-      "id": "https://example.org/activity/20150101000000",
-      "type": [ "Create", "prov:Activity" ],
-      "actor": {
-        "id": "https://example.org/#eric",
-        "name": "Eric"
-      },
-      "summary": "Eric wrote a note.",
-      "object": {
-        "id": "https://example.org/entry/20150101000000",
-        "type": [ "Note", "prov:Entity" ],
-        "attributedTo": "https://example.org/#eric",
-        "content": "Remember... all I'm offering is the trooth. Nothing more."
-      },
-      "published": "2015-01-01T00:00:00Z"
-    },
-    {
-      "id": "https://example.org/activity/20150101000059",
-      "type": [ "Update", "prov:Activity", "oa:Annotation" ],
-      "summary": "Eric edited a note.",
-      "dcterms:created": "2015-01-01T00:00:59Z",
-      "dcterms:creator": { "@id": "https://example.org/#eric" },
-      "oa:hasBody": {
-        "id": "https://example.org/entry/20150101000059",
-        "type": [ "Note", "prov:Entity" ],
-        "content": "Remember... all I'm offering is the truth. Nothing more.",
-        "prov:wasAttributedTo": { "@id": "https://example.org/#eric" },
-        "prov:wasRevisionOf": { "@id": "https://example.org/entry/20150101000000" }
-      },
-      "oa:hasTarget": { "@id": "https://example.org/entry/20150101000000" },
-      "oa:motivatedBy": { "@id": "oa:editing" },
-      "prov:generated": { "@id": "https://example.org/entry/20150101000059" },
-      "prov:wasInformedBy": { "@id": "https://example.org/activity/20150101000000" }
-    },
-    {
-      "id": "https://example.org/activity/20150101010101",
-      "type": [ "Delete", "prov:Activity" ],
-      "actor": "https://example.org/#eric",
-      "summary": "Eric deleted a note.",
-      "object": "https://example.org/entry/20150101000059",
-      "published": "2015-01-01T01:01:01Z"
-    }
-  ]
-}</pre>
-</aside>
-  </section>
-
-  <section class="appendix informative" id="changelog">
-
-    <h2>Changelog</h2>
-
-    <p>
-      The following notable changes have been made to this document since the
-      previous candidate recommendation of <a href="https://www.w3.org/TR/2016/CR-activitystreams-core-20161215/#changelog">2016-12-15</a>.
-    </p>
-
-    <ul>
-      <li>
-        Removed process sections, especially those noting exit criteria and
-        at-risk features.
-      </li>
-      <li>
-        Updated Collection Paging to clarify additional
-        <code><a>CollectionPage</a></code> properties.
-      </li>
-      <li>
-        Used better wording for summary as text representation.
-      </li>
-      <li>
-        Updated context examples to include more realistic complex contexts.
-      </li>
-    </ul>
-
-  </section>
-
-
-  <section id="notes">
+  <section id="notes" class="appendix">
     <h2>Implementation Notes</h2>
 
   <section id="audienceTargeting">
@@ -9132,6 +8818,221 @@ profile-URI   = URI</"></"></pre>
 </section>
 
   <section class="appendix informative">
+    <h2>Example using Multiple Vocabularies</h2>
+
+    <p>
+        It is possible use multiple vocabularies to cover particular
+        characteristics of the activities like data provenance and annotations,
+        which can compliment the Activity Vocabulary. For example: Eric writes a
+        short note to be shared with his followers. After posting the note, he
+        notices a spelling error. He edits the note and re-posts it. Later, Eric
+        decides that the information in the note is incorrect. He deletes the
+        note.
+    </p>
+
+     <a id="fig-a-series-of-activities-creating-editing-and-deleting-a-note" data-no-link-to-dfn></a>
+     <aside class="example"><p>A series of activities; creating, editing, and deleting a note.</p>
+<a id="ex27-jsonld" data-no-link-to-dfn></a>
+<pre class="json">{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "oa": "http://www.w3.org/ns/oa#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "dcterms:created": {
+        "@id": "dcterms:created",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ],
+  "summary": "Editing history of a note",
+  "type": "Collection",
+  "items": [
+    {
+      "id": "https://example.org/activity/20150101000000",
+      "type": [ "Create", "prov:Activity" ],
+      "actor": {
+        "id": "https://example.org/#eric",
+        "name": "Eric"
+      },
+      "summary": "Eric wrote a note.",
+      "object": {
+        "id": "https://example.org/entry/20150101000000",
+        "type": [ "Note", "prov:Entity" ],
+        "attributedTo": "https://example.org/#eric",
+        "content": "Remember... all I'm offering is the trooth. Nothing more."
+      },
+      "published": "2015-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://example.org/activity/20150101000059",
+      "type": [ "Update", "prov:Activity", "oa:Annotation" ],
+      "summary": "Eric edited a note.",
+      "dcterms:created": "2015-01-01T00:00:59Z",
+      "dcterms:creator": { "@id": "https://example.org/#eric" },
+      "oa:hasBody": {
+        "id": "https://example.org/entry/20150101000059",
+        "type": [ "Note", "prov:Entity" ],
+        "content": "Remember... all I'm offering is the truth. Nothing more.",
+        "prov:wasAttributedTo": { "@id": "https://example.org/#eric" },
+        "prov:wasRevisionOf": { "@id": "https://example.org/entry/20150101000000" }
+      },
+      "oa:hasTarget": { "@id": "https://example.org/entry/20150101000000" },
+      "oa:motivatedBy": { "@id": "oa:editing" },
+      "prov:generated": { "@id": "https://example.org/entry/20150101000059" },
+      "prov:wasInformedBy": { "@id": "https://example.org/activity/20150101000000" }
+    },
+    {
+      "id": "https://example.org/activity/20150101010101",
+      "type": [ "Delete", "prov:Activity" ],
+      "actor": "https://example.org/#eric",
+      "summary": "Eric deleted a note.",
+      "object": "https://example.org/entry/20150101000059",
+      "published": "2015-01-01T01:01:01Z"
+    }
+  ]
+}</pre>
+</aside>
+  </section>
+
+  <section id="activitystreams-1.0a" class="appendix informative">
+
+    <h2>Deprecated Activity Streams 1.0 Syntax</h2>
+
+    <p>
+      Note: While this appendix sections is non-normative, it uses normative
+      terms such as MUST. Where used, the meaning is to indicate what would
+      be required to properly implement the Activity Streams 1.0 backwards
+      compatibility model described in this appendix if an implementer chose
+      to do so.
+    </p><p>
+
+    </p><p>
+      While the syntax defined by this specification diverges from
+      that defined by JSON Activity Streams 1.0, the fundamental model
+      defined by that original specification remains intact. Specific
+      processing rules are defined by
+      this specification that allow existing Activity Streams 1.0
+      documents to be mapped to and processed as an Activity Streams 2.0
+      document.
+    </p>
+
+    <p>
+      The JSON syntax defined by this specification differs somewhat from
+      that defined in the original JSON Activity Streams 1.0
+      [[AS1]] specification in ways that are not backwards
+      compatible.  Implementations can choose to continue supporting the
+      JSON Activity Streams 1.0 syntax but ought consider it to be
+      deprecated.  This means that while implementations can continue to
+      consume the 1.0 syntax, they should not output the 1.0 syntax unless
+      specifically interacting with older non-2.0 compliant
+      implementations.
+    </p>
+
+    <p>
+      Specifically:
+    </p>
+
+    <ol>
+    <li>
+      Implementations can use the "<code>application/stream+json</code>" MIME
+      media type when producing a JSON serialization using the Activity
+      Streams 1.0 syntax, and "<code>application/activity+json</code>"
+      when producing a serialization conforming to the 2.0 syntax.
+    </li>
+    <li>
+      Implementations that process serializations identified using either
+      the "<code>application/stream+json</code>" or the more
+      generic "<code>application/json</code>" MIME media type MUST follow
+      the syntax and processing rules set by [[AS1]].  The 2.0
+      syntax and processing rules apply only when handling
+      serializations using the "<code>application/activity+json</code>" media
+      type.
+    </li>
+    <li>
+      When processing Activity Streams 1.0 documents using a JSON-LD
+      processing model, implementations can use the special AS 1.0 to AS 2.0
+      expansion @context definition provided
+      <a href="https://www.w3.org/ns/activitystreams1-context.jsonld">here</a> to produce
+      the JSON-LD expanded representation. Refer to the
+      <a href="https://www.w3.org/TR/json-ld-api/#expansion-algorithms">JSON-LD
+      Processing Algorithms and API</a> for details.
+    </li>
+    <li>
+      When processing Activity Streams 1.0 documents and converting those to
+      2.0, implementations ought to treat <code>id</code> as an alias for the
+      JSON-LD <code>@id</code> key word; and the <code>objectType</code> and
+      <code>verb</code> properties as aliases for the JSON-LD
+      <code>@type</code> keyword.
+    </li>
+    <li>
+      Activity Streams 1.0 uses the <code>displayName</code> property which
+      has been renamed to <code>name</code> in Activity Streams 2.0.
+      Implementations ought to treat <code>displayName</code> as an alias
+      for <code>name</code>.
+    </li>
+    <li>
+      Activity Streams 1.0 uses the <code>title</code> property which has
+      been dropped from Activity Streams 2.0. Implementations processing
+      Activity Streams 1.0 documents as Activity Streams 2.0 ought to treat
+      instances of the <code>title</code> property as an extension.
+    </li>
+    <li>
+      This document redefines the
+      <code><a href="#dfn-content">content</a></code> and
+      <code><a href="#dfn-summary">summary</a></code>
+      properties as natural language values which means their values can be expressed
+      as either a string or an object mapping language tags to string values.
+      In the 1.0 syntax, these are expressed solely as String values.  Because
+      the 1.0 values are a valid subset allowed by this specification,
+      implementations are not required to take any specific action to continue
+      supporting those values.
+    </li>
+    <li>
+      This document redefines a large number of common properties
+      defined originally as Objects in 1.0 as either
+      <a data-lt="Object">Objects</a> or <a data-lt="Link">Links</a>. The JSON-LD
+      serialization allows such property values to be expressed as either an
+      IRI String, an JSON object, or an Array of IRI Strings and JSON objects.
+      Because the 1.0 values are a valid subset allowed by this specification,
+      existing implementations are not required to take any specific action to
+      continue supporting those values.
+    </li>
+    <li>
+      This specification deprecates the <code>upstreamDuplicates</code> and
+      <code>downstreamDuplicates</code> properties defined by Activity Streams
+      1.0 and does not provide a replacement. This is due largely to lack of any
+      reasonable implementation evidence. While the
+      <code>upstreamDuplicates</code> and <code>downstreamDuplicates</code>
+      properties MAY continue to be used, implementations SHOULD avoid them.
+    </li>
+    <li>
+      In Activity Streams 1.0, the "<code>post</code>" verb was defined to
+      describe the action of both creating an object and "posting" or uploading
+      it to a service. This specification replaces the "<code>post</code>" verb
+      with separate
+      <code><a href="#dfn-create">Create</a></code> and
+      <code><a href="#dfn-add">Add</a></code>
+      Activity types. When processing Activity Streams 1.0 documents and
+      converting those into 2.0, implementations SHOULD treat instances of the
+      "<code>post</code>" verb as equivalent to
+      <code><a href="#dfn-create">Create</a></code>
+      <i>if there is no <code>target</code> property specified</i>; and
+      equivalent to
+      <code><a href="#dfn-add">Add</a></code>
+      <i>if there is a <code>target</code> property specified</i>.
+    </li>
+    </ol>
+
+    <p>
+      By following these guidelines, all JSON Activity Streams 1.0
+      serializations can be processed successfully by 2.0 implementations.
+    </p>
+
+  </section>
+
+  <section class="appendix informative">
     <h2>Non-normative Ontology Definition</h2>
 
     <p>
@@ -9147,43 +9048,147 @@ profile-URI   = URI</"></"></pre>
 
   </section>
 
+  <section class="appendix">
+
+    <h2>Acknowledgements</h2>
+
+    <p>
+      The Activity Streams 2.0 specification is a product of the W3C
+      Social Web Working Group. The editors thank all of the Working
+      Group members who contributed to the conversations, issues and
+      testing that helped shape the current specification.
+    </p>
+
+    <p>
+      This specification is heavily influenced by the JSON Activity
+      Streams 1.0 specification originally co-authored by Martin
+      Atkins, Will Norris, Chris Messina, Monica Wilkinson, Rob Dolin and
+      James Snell.  The editors are very thankful for their significant
+      contributions and gladly stands on their shoulders.  Some portions of
+      the original text of Activity Streams 1.0 are used in this document.
+    </p>
+
+    <p>
+     The editors also wish to thank all of those who contributed to
+     Activity Streams prior to the specification being picked up as a
+     contribution to the W3C Social Web Working Group. Activity Streams 1.0
+     was a community driven effort and the specification would not be where it
+     is today without the earlier contributions from the community, including,
+     but not limited to: Abdul Qabiz, Adina Levin, Adrian Chan,
+     Adriana Javier, Alan Hoffman, Alex Kessinger, Alexander Ovchinnikov,
+     Alexander Zhuravlev, Alexandre Loureiro Solleiro, Amy Walgenbach,
+     Andres Vidal, Angel Robert Marquez, Ari Steinberg, Arjan
+     Scherpenisse, Arne Roomann-Kurrik, Beau Lebens, Ben Hedrington, Ben
+     Metcalfe, Ben Werdmuller, Benjamin Goering, Bill de hOra, Bo Xing,
+     Bob Aman, Bob Wyman, Brett Slatkin, Brian Walsh, Brynn Evans, Charlie
+     Cauthen, Chris Chabot, Chris Toomey, Christian
+     Crumlish, Dan Brickley, Dan Scott, Daniel Chapman, Danny Ayers, Dare
+     Obasanjo, Darren Bounds, David Cramer, David Nelson, David Recordon,
+     DeWitt Clinton, Douglas Pearce, Ed Summers, Elias Bizannes, Elisabeth
+     Norris, Eric Marcoullier, Eric Woods, Evan Prodromou, Gee-Hsien
+     Chuang, Greg Biggers, Gregory Foster, Henry Saputra, Hillary Madsen,
+     Howard Liptzin, Hung Tran, Ian Kennedy, Ian Mulvany, Ivan Pulleyn,
+     Jacob Kim, James Falkner, James Pike, James Walker, Jason Kahn, Jason
+     Kantz, Jeff Kunins, Jeff Martin, Jian Lin, Johannes Ernst, John
+     Panzer, Jon Lebkowsky, Jon Paul Davies, Jonathan Coffman, Jonathan
+     Dugan, Joseph Boyle, Joseph Holsten, Joseph Smarr, Josh Brewer, Jud
+     Valeski, Julien Chaumond, Julien Genestoux, Jyri Engestroem, Kaliya
+     Hamlin, Kevin Marks, Laurent Eschenauer, Laurie Voss, Leah Culver,
+     Libby Miller, Manu Mukerji, Mark Weitzel, Marko Degenkolb, Marshall
+     Kirkpatrick, Martin Svensson, Marty Alchin, Mary
+     Hoder, Matt Leventi, Matt Wilkinson, Matthias Mueller-Prove, Max
+     Engel, Max Wegmueller, Melvin Carvalho, Michael Buckbee, Michael
+     Chan, Michael Richardson, Michael Sullivan, Mike Macgirvin, Mislav
+     Marohni&#x107;, Mo Jangda, Nate Benes, NeilFred
+     Picciotto, Nick Howard, Nick Lothian, Nissan Dookeran, Nitya
+     Narasimhan, Pablo Martin, Padraic Brady, Pat Cappelaere, Patrick
+     Aljord, Peter Ferne, Peter Reiser, Peter Saint-Andre, Phil Wolff,
+     Philip (flip) Kromer, Richard Cunningham, Richard Zhao, Rick
+     Severson, Robert Hall, Robert Langbert, Robin Cover,
+     Ryan Boyd, Sam Sethi, Scott Raymond, Scott Seely, Simon Grant, Simon
+     Wistow, Stephen Garcia, Stephen Sisk, Stephen Paul Weber, Steve Ivy,
+     Steve Midgley, Steven Livingstone-Perez, Sylvain Carle, Sylvain
+     Hellegouarch, Tantek &#xC7;elik, Tatu Saloranta, Tim Moore, Timothy Young,
+     Todd Barnard, Tosh Meston, Tyler Gillies, Zach Copley,
+     Laurent-Walter Goix, Matthew Marum, Andy Smith, and Zach Shepherd.
+   </p>
+
+  </section>
+
   <section class="appendix informative" id="changelog">
 
     <h2>Changelog</h2>
 
     <p>
-      The following notable changes have been made to this document since the
-      previous candidate recommendation of <a href="https://www.w3.org/TR/2016/CR-activitystreams-vocabulary-20161215/#changelog">2016-12-15</a>.
+      The following change applies to both the Core and Vocabulary documents:
     </p>
 
     <ul>
       <li>
-        Removed the four normative <code><a href="#relationship-prop">relationship</a></code> values for
-        lack of implementation. Changed examples to use terms from the
-        <a href="https://vocab.org/relationship/">Relationship</a> vocabulary.
-      </li>
-      <li>
         Removed process sections, especially those noting exit criteria and
         at-risk features.
       </li>
-      <li>
-        Fixed a typo in <code><a>deleted</a></code> range.
-      </li>
-      <li>
-        Added <code>datetime</code> and <code>boolean</code> to range of
-        <code><a>closed</a></code> property.
-      </li>
-      <li>
-        Set the domain of the <code><a>first</a></code>,
-        <code><a>last</a></code>, and <code><a>current</a></code> properties to
-        <code><a>Collection</a></code>.
-      </li>
     </ul>
+
+    <section>
+
+      <h3>Core</h3>
+
+      <p>
+        The following notable changes have been made to this document since the
+        previous candidate recommendation of <a href="https://www.w3.org/TR/2016/CR-activitystreams-core-20161215/#changelog">2016-12-15</a>.
+      </p>
+
+      <ul>
+        <li>
+          Updated Collection Paging to clarify additional
+          <code><a>CollectionPage</a></code> properties.
+        </li>
+        <li>
+          Used better wording for summary as text representation.
+        </li>
+        <li>
+          Updated context examples to include more realistic complex contexts.
+        </li>
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h3>Vocabulary</h3>
+
+      <p>
+        The following notable changes have been made to this document since the
+        previous candidate recommendation of <a href="https://www.w3.org/TR/2016/CR-activitystreams-vocabulary-20161215/#changelog">2016-12-15</a>.
+      </p>
+
+      <ul>
+        <li>
+          Removed the four normative <code><a href="#relationship-prop">relationship</a></code> values for
+          lack of implementation. Changed examples to use terms from the
+          <a href="https://vocab.org/relationship/">Relationship</a> vocabulary.
+        </li>
+        <li>
+          Fixed a typo in <code><a>deleted</a></code> range.
+        </li>
+        <li>
+          Added <code>datetime</code> and <code>boolean</code> to range of
+          <code><a>closed</a></code> property.
+        </li>
+        <li>
+          Set the domain of the <code><a>first</a></code>,
+          <code><a>last</a></code>, and <code><a>current</a></code> properties to
+          <code><a>Collection</a></code>.
+        </li>
+      </ul>
+
+    </section>
 
   </section>
 
 
-  <section id="tof"></section>
+  <section id="tof" class="appendix"></section>
 
 <script type="text/javascript" src="https://www.w3.org/scripts/nanotabs/0.9/nanotabs.js">
 </script>
