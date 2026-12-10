@@ -7,44 +7,49 @@
   <script class="remove">
   var respecConfig = {
     specStatus: "ED",
-    prEnd: "2017-05-11",
-    crEnd: "2017-01-12",
+    shortName: "activitystreams",
+    group: "wg/social",
+    github: {
+      repoURL: "https://github.com/w3c/activitystreams",
+      branch: "main"
+    },
+    wgPublicList: "public-socialweb",
+    edDraftURI: "https://w3c.github.io/activitystreams/",
+    canonicalURI: "edDraft",
+    errata: "https://github.com/w3c/activitystreams/blob/main/ERRATA.md",
     license: "w3c-software-doc",
-    edDraftURI: "https://w3c.github.io/activitystreams/core/",
-    testSuiteURI: "https://github.com/w3c/activitystreams/tree/master/test",
-    implementationReportURI: "https://github.com/w3c/activitystreams/tree/master/implementation-reports",
-    errata: "https://github.com/w3c/activitystreams/blob/master/ERRATA.md",
-    shortName: "activitystreams-core",
     editors: [
+      {
+        name: "Evan Prodromou",
+        url: "https://socialwebfoundation.org/author/evanprodromou/",
+        w3cid: "43626"
+      }
+    ],
+    formerEditors: [
       {
         name: "James M Snell",
         url: "https://jasnell.me",
-        company: "IBM",
-        companyUrl: "https://ibm.com",
-        w3cid:"26988"
+        w3cid: "26988"
+      }
+    ],
+    authors: [
+      {
+        name: "James M Snell",
+        url: "https://jasnell.me"
       },
       {
         name: "Evan Prodromou",
-        url: "https://fuzzy.ai/about",
-        company: "Fuzzy.ai",
-        companyUrl: "https://fuzzy.ai",
-        w3cid: "43626"
+        url: "https://socialwebfoundation.org/author/evanprodromou/"
       }
-      ],
-
+    ],
     maxTocLevel: 2,
-    previousMaturity: "CR",
-    previousPublishDate:  "2016-12-15",
-    group: "wg/social",
-    wg: "Social Web Working Group",
-    wgURI: "https://www.w3.org/Social/WG",
-    wgPublicList: "public-socialweb",
-    wgPatentURI: "https://www.w3.org/2004/01/pp-impl/72531/status",
-    localBiblio:  {
+    testSuiteURI: "https://github.com/w3c/activitystreams/tree/main/test",
+    implementationReportURI: "https://github.com/w3c/activitystreams/tree/main/implementation-reports",
+    localBiblio: {
       "AS1": {
         title: "JSON Activity Streams 1.0",
         href: "https://activitystrea.ms/specs/json/1.0/",
-        authors:  [
+        authors: [
           "J. Snell",
           "M. Atkins",
           "W. Norris",
@@ -52,43 +57,32 @@
           "M. Wilkinson",
           "R. Dolin"
         ],
-        status:   "unofficial",
-        publisher:  "https://activitystrea.ms"
+        status: "unofficial",
+        publisher: "https://activitystrea.ms"
       },
       "SWP": {
         title: "Social Web Protocols",
         href: "https://www.w3.org/TR/social-web-protocols/",
-        authors:  [
+        authors: [
           "A. Guy"
         ]
       }
     },
-    otherLinks: [{
-      key: 'Repository',
-      data: [
-        {
-          value: 'Github',
-          href: 'https://github.com/w3c/activitystreams'
-        },
-        {
-          value: 'Issues',
-          href: 'https://github.com/w3c/activitystreams/issues'
-        },
-        {
-          value: 'Commits',
-          href: 'https://github.com/w3c/activitystreams/commits/master'
-        }
-      ]
+    otherLinks: [
+      {
+        key: "Test",
+        data: [
+          {
+            value: "Validator",
+            href: "https://as2.rocks/"
+          }
+        ]
+      }
+    ],
+    lint: {
+      "check-punctuation": true
     },
-    {
-      key: 'Test',
-      data: [
-        {
-          value: 'Validator',
-          href: 'https://as2.rocks/'
-        }
-      ]
-    }]
+    doJsonLd: true
   };
   </script>
   <style>
