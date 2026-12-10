@@ -460,8 +460,7 @@ as2-date-time    = full-date "T" as2-full-time
         'Martin's Blog' at 3:04 PM UTC on February 10, 2015."  Some additional
         details about the article, actor and target blog are given using
         properties defined by the
-        <a href="#vocabulary">Activity Streams 2.0
-        Vocabulary</a>.
+        <a href="#vocabulary">Activity Vocabulary</a>.
       </p>
 <a id="ex2-jsonld" data-no-link-to-dfn></a>
 <pre class="json">{
@@ -1871,10 +1870,10 @@ as2-date-time    = full-date "T" as2-full-time
 
   <section id="vocabulary">
 
-    <h2>Vocabulary</h2>
+    <h2>Activity Vocabulary</h2>
 
       <p>
-        The Activity Streams 2.0 Vocabulary defines a set of abstract types
+        The <dfn>Activity Vocabulary</dfn> defines a set of abstract types
         and properties that describe past, present and future Activities.
         The vocabulary is defined in two parts:
         <ol>
@@ -1897,12 +1896,6 @@ as2-date-time    = full-date "T" as2-full-time
         <a href="#syntaxconventions">Activity Streams 2.0 Core Syntax</a>.
       </p>
 
-      <p>
-        The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT",
-        "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this
-        document are to be interpreted as described in [[!RFC2119]].
-      </p>
-
       <section id="termconventions">
 
         <h3>Conventions</h3>
@@ -1910,8 +1903,7 @@ as2-date-time    = full-date "T" as2-full-time
         <p>
           Unless otherwise specified, all properties defined as
           <code>xsd:dateTime</code> values MUST conform to the rules
-          defined in Activity Streams 2.0 Core,
-          <a href="#dates">Section 2.3</a>.
+          defined in <a href="#dates"></a>.
         </p>
 
         <p>
@@ -1973,13 +1965,18 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Notes:</td>
             <td>
-              Describes an object of any kind. The Object type serves as the
-              base type for most of the other kinds of objects defined in the
-              Activity Vocabulary, including other Core types such as
-              <code><a>Activity</a></code>,
-              <code><a>IntransitiveActivity</a></code>,
-              <code><a>Collection</a></code> and
-              <code><a>OrderedCollection</a></code>.
+              <p>
+                Describes an object of any kind. The Object type serves as the
+                base type for most of the other kinds of objects defined in the
+                Activity Vocabulary, including other Core types such as
+                <code><a>Activity</a></code>,
+                <code><a>IntransitiveActivity</a></code>,
+                <code><a>Collection</a></code> and
+                <code><a>OrderedCollection</a></code>.
+              </p>
+              <p>
+                See also <a href="#object-model"></a>.
+              </p>
             </td>
           </tr>
           <tr>
@@ -2042,17 +2039,22 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Notes:</td>
             <td>
-              A Link is an indirect, qualified reference to a resource identified
-              by a URL. The fundamental model for links is established by
-              [[!RFC5988]]. Many of the properties defined by the Activity
-              Vocabulary allow values that are either instances of
-              <code><a>Object</a></code> or <code><a>Link</a></code>. When
-              a <code><a>Link</a></code> is used, it establishes a
-              <a href="https://patterns.dataincubator.org/book/qualified-relation.html">qualified relation</a>
-              connecting the subject (the containing object) to the resource
-              identified by the <code><a>href</a></code>.
-              Properties of the <code><a>Link</a></code> are properties of the
-              reference as opposed to properties of the resource.
+              <p>
+                A Link is an indirect, qualified reference to a resource identified
+                by a URL. The fundamental model for links is established by
+                [[!RFC5988]]. Many of the properties defined by the Activity
+                Vocabulary allow values that are either instances of
+                <code><a>Object</a></code> or <code><a>Link</a></code>. When
+                a <code><a>Link</a></code> is used, it establishes a
+                <a href="https://patterns.dataincubator.org/book/qualified-relation.html">qualified relation</a>
+                connecting the subject (the containing object) to the resource
+                identified by the <code><a>href</a></code>.
+                Properties of the <code><a>Link</a></code> are properties of the
+                reference as opposed to properties of the resource.
+              </p>
+              <p>
+                See also <a href="#link-model"></a>.
+              </p>
             </td>
           </tr>
           <tr>
@@ -2102,13 +2104,18 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Notes:</td>
             <td>
-              An Activity is a subtype of <code><a>Object</a></code> that
-              describes some form of action that may happen, is currently
-              happening, or has already happened. The <code>Activity</code>
-              type itself serves as an abstract base type for all types of
-              activities. It is important to note that the <code>Activity</code>
-              type itself does not carry any specific semantics about the kind
-              of action being taken.
+              <p>
+                An Activity is a subtype of <code><a>Object</a></code> that
+                describes some form of action that may happen, is currently
+                happening, or has already happened. The <code>Activity</code>
+                type itself serves as an abstract base type for all types of
+                activities. It is important to note that the <code>Activity</code>
+                type itself does not carry any specific semantics about the kind
+                of action being taken.
+              </p>
+              <p>
+                See also <a href="#activity-model"></a>.
+              </p>
             </td>
           </tr>
           <tr>
@@ -2161,10 +2168,15 @@ as2-date-time    = full-date "T" as2-full-time
           <tr>
             <td>Notes:</td>
             <td>
-              Instances of <code>IntransitiveActivity</code> are a subtype of
-              <code>Activity</code> representing intransitive actions. The
-              <code><a href="#object-prop">object</a></code> property is
-              therefore inappropriate for these activities.
+              <p>
+                Instances of <code>IntransitiveActivity</code> are a subtype of
+                <code>Activity</code> representing intransitive actions. The
+                <code><a href="#object-prop">object</a></code> property is
+                therefore inappropriate for these activities.
+              </p>
+              <p>
+                See also <a href="#intransitiveactivity-model"></a>.
+              </p>
             </td>
           </tr>
           <tr>
@@ -2216,9 +2228,7 @@ as2-date-time    = full-date "T" as2-full-time
                 sets of <code><a>Object</a> or <a>Link</a></code> instances.
               </p>
               <p>
-                Refer to the
-                <a href="#collection-model">Activity Streams 2.0 Core</a> specification for a complete description of the
-                <code>Collection</code> type.
+                See also <a href="#collection-model"></a>.
               </p>
             </td>
           </tr>
@@ -2276,6 +2286,9 @@ as2-date-time    = full-date "T" as2-full-time
                   of the logical collection are assumed to always be strictly
                   ordered.
                 </p>
+                <p>
+                  See also <a href="#collection-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -2321,9 +2334,10 @@ as2-date-time    = full-date "T" as2-full-time
               <td>
                 <p>
                   Used to represent distinct subsets of items from a
-                  <code>Collection</code>. Refer to the
-                  <a href="#collectionpage-model">Activity Streams 2.0 Core</a> for a complete description of the
-                  <code>CollectionPage</code> object.
+                  <code>Collection</code>.
+                </p>
+                <p>
+                  See also <a href="#paging"></a>.
                 </p>
               </td>
             </tr>
@@ -2376,9 +2390,10 @@ as2-date-time    = full-date "T" as2-full-time
               <td>
                 <p>
                   Used to represent ordered subsets of items from an
-                  <code>OrderedCollection</code>. Refer to the
-                  <a href="#orderedcollectionpage-model">Activity Streams 2.0 Core</a> for a complete description of the
-                  <code>OrderedCollectionPage</code> object.
+                  <code>OrderedCollection</code>.
+                </p>
+                <p>
+                  See also <a href="#paging"></a>.
                 </p>
               </td>
             </tr>
@@ -2979,6 +2994,9 @@ as2-date-time    = full-date "T" as2-full-time
                   Indicates that the <code>actor</code> likes, recommends or
                   endorses the <code>object</code>. The <code>target</code> and
                   <code>origin</code> typically have no defined meaning.</p>
+                <p>
+                  See also <a href="#activity-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -3803,7 +3821,12 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Notes:</td>
               <td>
-                Describes a software application.
+                <p>
+                  Describes a software application.
+                </p>
+                <p>
+                  See also <a href="#actor-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -3832,7 +3855,12 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Notes:</td>
               <td>
-                Represents a formal or informal collective of Actors.
+                <p>
+                  Represents a formal or informal collective of Actors.
+                </p>
+                <p>
+                  See also <a href="#actor-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -3862,7 +3890,12 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Notes:</td>
               <td>
-                Represents an organization.
+                <p>
+                  Represents an organization.
+                </p>
+                <p>
+                  See also <a href="#actor-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -3892,7 +3925,12 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Notes:</td>
               <td>
-                Represents an individual person.
+                <p>
+                  Represents an individual person.
+                </p>
+                <p>
+                  See also <a href="#actor-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -3921,7 +3959,12 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Notes:</td>
               <td>
-                Represents a service of any kind.
+                <p>
+                  Represents a service of any kind.
+                </p>
+                <p>
+                  See also <a href="#actor-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -4320,8 +4363,13 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Notes:</td>
               <td>
-                Represents a logical or physical location. See
-                <a href="#places"></a> for additional information.
+                <p>
+                  Represents a logical or physical location. See
+                  <a href="#places"></a> for additional information.
+                </p>
+                <p>
+                  See also <a href="#object-model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -4364,7 +4412,12 @@ as2-date-time    = full-date "T" as2-full-time
             <tr>
               <td>Notes:</td>
               <td>
-                A specialized <code><a>Link</a></code> that represents an @mention.
+                <p>
+                  A specialized <code><a>Link</a></code> that represents an @mention.
+                </p>
+                <p>
+                  See also <a href="#model"></a>.
+                </p>
               </td>
             </tr>
             <tr>
@@ -7583,12 +7636,13 @@ profile-URI   = URI</"></"></pre>
         from Activity Streams 1.0. Conforming documents must include properties
         and types from the Activity Vocabulary. Conforming documents that use
         other vocabularies must also include equivalent Activity Vocabulary
-        properties and types as illustrated in Section C. Conforming documents
+        properties and types as illustrated in
+        <a href="#example-using-multiple-vocabularies"></a>. Conforming documents
         must not use features of JSON-LD or other serialization features
-        disallowed in this specification, as in Section 2. Conforming
+        disallowed in this specification, as in <a href="#syntaxconventions"></a>. Conforming
         documents that include types or properties beyond those defined in the
-        Activity Streams 2.0 Vocabulary must use the extensibility features
-        defined in section 5.
+        Activity Vocabulary must use the extensibility features
+        defined in <a href="#extensibility"></a>.
       </p>
 
       <p>
@@ -7641,9 +7695,10 @@ profile-URI   = URI</"></"></pre>
           Conforming publishers are implementations that create and publish
           conforming documents. Conforming publishers must make conforming
           documents available according to the serialization requirements of
-          section 2. Conforming publishers must consider privacy as described
-          in section 6. Conforming publishers must consider security as
-          described in section 7.
+          <a href="#syntaxconventions"></a>. Conforming publishers must consider
+          privacy as described in <a href="#privacy"></a>. Conforming publishers
+          must consider security as described in
+          <a href="#security-considerations"></a>.
         </p>
 
         <p>
@@ -7690,8 +7745,9 @@ profile-URI   = URI</"></"></pre>
           other presentation mechanisms. Conforming consumers must faithfully
           translate the information represented in conforming documents into
           these other formats or media. Conforming consumers that re-publish
-          conforming documents must consider privacy as described in section 6
-          and security as described in section 7.
+          conforming documents must consider privacy as described in
+          <a href="#privacy"></a> and security as described in
+          <a href="#security-considerations"></a>.
         </p>
 
         <p>A non-exhaustive list of example consumers includes:
@@ -9036,14 +9092,12 @@ profile-URI   = URI</"></"></pre>
     <h2>Non-normative Ontology Definition</h2>
 
     <p>
-      A <i>non-normative</i> turtle definition of the Activity Streams
-      2.0 vocabulary is provided <a
+      A <i>non-normative</i> turtle definition of the <a>Activity Vocabulary</a> is provided <a
       href="/ns/activitystreams-owl">here</a> and/or
       at <a href="/ns/activitystreams">the namespace</a> as
       a convenience for implementers wishing to use RDF mechanisms for
       processing Activity Streams 2.0. Note, however, that this
-      document provides the normative definition of the Activity
-      Streams 2.0 vocabulary.
+      document provides the normative definition of the Activity Vocabulary.
     </p>
 
   </section>
