@@ -9120,70 +9120,50 @@ profile-URI   = URI</"></"></pre>
     <h2>Changelog</h2>
 
     <p>
-      The following change applies to both the Core and Vocabulary documents:
+      The following notable changes have been made to this specification since
+      the 2016-12-15 candidate recommendations of the
+      <a href="https://www.w3.org/TR/2016/CR-activitystreams-core-20161215/#changelog">Core</a>
+      and <a href="https://www.w3.org/TR/2016/CR-activitystreams-vocabulary-20161215/#changelog">Vocabulary</a>
+      documents.
     </p>
 
     <ul>
       <li>
+        Combined the Activity Streams 2.0 Core and Vocabulary documents into a
+        single specification.
+      </li>
+      <li>
         Removed process sections, especially those noting exit criteria and
         at-risk features.
       </li>
+      <li>
+        Updated Collection Paging to clarify additional
+        <code><a>CollectionPage</a></code> properties.
+      </li>
+      <li>
+        Used better wording for summary as text representation.
+      </li>
+      <li>
+        Updated context examples to include more realistic complex contexts.
+      </li>
+      <li>
+        Removed the four normative <code><a href="#relationship-prop">relationship</a></code> values for
+        lack of implementation. Changed examples to use terms from the
+        <a href="https://vocab.org/relationship/">Relationship</a> vocabulary.
+      </li>
+      <li>
+        Fixed a typo in <code><a>deleted</a></code> range.
+      </li>
+      <li>
+        Added <code>datetime</code> and <code>boolean</code> to range of
+        <code><a>closed</a></code> property.
+      </li>
+      <li>
+        Set the domain of the <code><a>first</a></code>,
+        <code><a>last</a></code>, and <code><a>current</a></code> properties to
+        <code><a>Collection</a></code>.
+      </li>
     </ul>
-
-    <section>
-
-      <h3>Core</h3>
-
-      <p>
-        The following notable changes have been made to this document since the
-        previous candidate recommendation of <a href="https://www.w3.org/TR/2016/CR-activitystreams-core-20161215/#changelog">2016-12-15</a>.
-      </p>
-
-      <ul>
-        <li>
-          Updated Collection Paging to clarify additional
-          <code><a>CollectionPage</a></code> properties.
-        </li>
-        <li>
-          Used better wording for summary as text representation.
-        </li>
-        <li>
-          Updated context examples to include more realistic complex contexts.
-        </li>
-      </ul>
-
-    </section>
-
-    <section>
-
-      <h3>Vocabulary</h3>
-
-      <p>
-        The following notable changes have been made to this document since the
-        previous candidate recommendation of <a href="https://www.w3.org/TR/2016/CR-activitystreams-vocabulary-20161215/#changelog">2016-12-15</a>.
-      </p>
-
-      <ul>
-        <li>
-          Removed the four normative <code><a href="#relationship-prop">relationship</a></code> values for
-          lack of implementation. Changed examples to use terms from the
-          <a href="https://vocab.org/relationship/">Relationship</a> vocabulary.
-        </li>
-        <li>
-          Fixed a typo in <code><a>deleted</a></code> range.
-        </li>
-        <li>
-          Added <code>datetime</code> and <code>boolean</code> to range of
-          <code><a>closed</a></code> property.
-        </li>
-        <li>
-          Set the domain of the <code><a>first</a></code>,
-          <code><a>last</a></code>, and <code><a>current</a></code> properties to
-          <code><a>Collection</a></code>.
-        </li>
-      </ul>
-
-    </section>
 
   </section>
 
