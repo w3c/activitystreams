@@ -18,6 +18,7 @@ var fs = require("fs");
 var path = require("path");
 
 var htmlparser = require("htmlparser2");
+var cssselect = require("css-select");
 
 var filename = process.argv[2];
 var basename = process.argv[3];
@@ -29,21 +30,14 @@ var handler = new htmlparser.DomHandler(function (err, dom) {
   if (err) {
     console.error(err);
   } else {
-    htmlparser.DomUtils.findAll(function(elem) {
-      var id;
-      var contents;
-      if (htmlparser.DomUtils.isTag(elem) && elem.name == "div") {
-        id = htmlparser.DomUtils.getAttributeValue(elem, "id");
-        if (id && id.match(/ex\w+-jsonld/)) {
-          contents = htmlparser.DomUtils.getText(elem);
-          fs.writeFile(path.join("..", basename+"-"+id+".json"), contents, function(err) {
-            if (err) {
-              console.error(err);
-            }
-          });
+    cssselect.selectAll("pre.example, .example pre", dom).forEach(function(elem, index) {
+      var contents = htmlparser.DomUtils.getText(elem);
+      fs.writeFile(path.join("..", basename+"-example-"+(index+1)+".json"), contents, function(err) {
+        if (err) {
+          console.error(err);
         }
-      }
-    }, dom);
+      });
+    });
   }
 });
 

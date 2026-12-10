@@ -24,6 +24,7 @@
   },
   "homepage": "https://github.com/w3c-social/activitystreams-test-documents#readme",
   "devDependencies": {
+    "css-select": "^6.0.0",
     "htmlparser2": "^3.9.0"
   }
 }
